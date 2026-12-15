@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Manual do EletricaBIM 0.2.0a21</title>
+<style>
+@page { size: A4; margin: 16mm 14mm; }
+body { font: 10.5pt/1.45 "Segoe UI", Arial, sans-serif; color: #1f2937; max-width: 820px; margin: 0 auto; padding: 0 12px; }
+h1 { font-size: 22pt; color: #0f766e; margin-bottom: 0; }
+h2 { font-size: 14pt; color: #0f766e; border-bottom: 1px solid #99c9c4; padding-bottom: 2px; margin-top: 22px; break-after: avoid; }
+h3 { font-size: 11.5pt; margin-bottom: 4px; break-after: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 9.5pt; }
+th, td { border: 1px solid #d1d5db; padding: 3px 6px; text-align: left; vertical-align: top; }
+th { background: #e6f2f1; }
+tr { break-inside: avoid; }
+img { width: 100%; border: 1px solid #d1d5db; }
+figure { margin: 10px 0; break-inside: avoid; }
+figcaption { font-size: 9pt; color: #6b7280; }
+.aviso { border: 2px solid #b91c1c; padding: 8px 12px; background: #fef2f2; }
+code { background: #f3f4f6; padding: 0 3px; }
+</style>
+</head>
+<body>
+
+<h1>EletricaBIM 0.2.0a21</h1>
+<p>Projeto elétrico predial de baixa tensão para Windows. Manual de uso, dezembro de 2026.</p>
+
+<p class="aviso"><b>Prévia: a parte elétrica está incompleta. Não use para obra nem para aprovar projeto.</b>
+As tabelas de cálculo são «de referência» e não foram conferidas no texto da NBR 5410. A estrutura é só desenho:
+nada é calculado nem dimensionado. Potências, alturas e medidas iniciais não vêm de norma nem de fabricante.</p>
+
+<h2>1. Instalação</h2>
+<ol>
+<li>Feche o EletricaBIM e execute <code>instalador\EletricaBIM-0.2.0a21-instalador.exe</code>. A instalação é por usuário, sem senha de administrador.</li>
+<li>O instalador não tem assinatura digital. Se o Windows avisar, use <b>Mais informações › Executar assim mesmo</b>. Confira o arquivo pelo <code>SHA256.txt</code> da mesma pasta.</li>
+<li>O programa vai para <code>%LOCALAPPDATA%\Programs\EletricaBIM</code>, com atalhos na área de trabalho e no menu Iniciar. Arquivos <code>.ebim</code> abrem com duplo clique.</li>
+</ol>
+<p>Reinstalar por cima atualiza o programa. Desinstalar não apaga projetos nem os dados em <code>%APPDATA%\EletricaBIM</code>.
+As versões anteriores ficam em <code>instalador\versoes-anteriores</code>.</p>
+<p>O projeto salvo nesta versão usa o <b>formato 12</b> e não abre em versões anteriores. Guarde uma cópia de projetos antigos antes de salvar por cima.</p>
+
+<h2>2. A tela</h2>
+<figure><img src="imagens/01-planta.png" alt="Tela principal com a planta da casa de exemplo"><figcaption>Planta da casa de exemplo, com a aba Elétrica aberta.</figcaption></figure>
+<table>
+<tr><th>Área</th><th>Para que serve</th></tr>
+<tr><td>Faixa de abas (alto)</td><td>Início, Editar, Arquitetura, Elétrica, Eletrodutos, Circuitos, Materiais, Tabelas, Vistas, Pranchas, Importar/Exportar e Propriedades. Em tela estreita, role com a roda do mouse ou use <b>Mais ▾</b>, no canto direito.</td></tr>
+<tr><td>Navegador de projeto</td><td>Pavimentos, pranchas, vistas, fundos e quadros.</td></tr>
+<tr><td>Propriedades</td><td>Dados do que está selecionado (ou da planta, ou da folha).</td></tr>
+<tr><td>Paletas de ferramentas</td><td>Pontos prontos por aba, com busca em todas as abas, favoritos e recentes.</td></tr>
+<tr><td>Linha de comando (baixo)</td><td>Comandos por nome ou atalho e coordenadas.</td></tr>
+<tr><td>Barra de status</td><td>Coordenadas, SNAP, ORTO, GRADE e pavimento ativo.</td></tr>
+</table>
+<p>A aba <b>Propriedades</b> liga e desliga os painéis (navegador, propriedades, paletas, camadas). Painel fechado por engano volta por ela.</p>
+
+<h3>Uso básico</h3>
+<ul>
+<li>Roda do mouse aproxima; botão do meio arrasta; duplo clique nele enquadra.</li>
+<li>Clique seleciona; Shift soma. Janela da esquerda para a direita pega o que está inteiro dentro; da direita para a esquerda, o que tocar.</li>
+<li>Mover, copiar e girar: selecione primeiro, depois chame o comando.</li>
+<li>Pontos digitados: <code>2,5;3</code> (absoluto), <code>@1;0</code> (relativo), <code>@3&lt;90</code> (distância e ângulo).</li>
+<li>Encerrar um comando: Esc, Enter com a linha vazia ou botão direito.</li>
+<li>F8 liga e desliga o ortogonal, inclusive no meio de uma parede.</li>
+<li>Ctrl+N novo, Ctrl+O abrir, Ctrl+S salvar, Ctrl+Shift+S salvar como. Desfazer e refazer na barra do alto e na aba Editar.</li>
+</ul>
+
+<h2>3. Roteiro de um projeto e o assistente</h2>
+<figure style="width:30%;float:right;margin:0 0 8px 14px"><img src="imagens/08-assistente.png" alt="Assistente de projeto"><figcaption>Assistente de projeto.</figcaption></figure>
+<p><b>Início › Assistente</b> abre uma janela com os 22 passos do projeto, do arquivo novo à emissão. Cada passo diz o que fazer, quais vêm antes e depois, em que aba fica o comando, e tem um botão que o executa.
+O passo fica verde quando o projeto mostra que ele foi feito. Os que não deixam marca (conferir o quadro de cargas, levantar materiais, compatibilizar, emitir) contam como feitos quando você os abre pelo assistente, pelo botão da faixa ou marca «Já fiz este passo».</p>
+<ol>
+<li>Salve o projeto logo no começo.</li>
+<li>Traga a arquitetura (ArchBIM, IFC ou fundo DWG, DXF, PDF ou imagem) e calibre a escala, ou desenhe as paredes.</li>
+<li>Coloque portas e janelas e nomeie os ambientes.</li>
+<li>Posicione o quadro e o padrão de entrada.</li>
+<li>Lance luzes, interruptores e tomadas.</li>
+<li><b>Auto-circuitar</b> (aba Circuitos).</li>
+<li><b>Ligar interruptor</b> às luzes e <b>Lançar automático</b> os eletrodutos (aba Eletrodutos).</li>
+<li><b>Verificar caminho</b> e <b>Testar todos</b>; resolva os erros de <b>Avisos</b>.</li>
+<li><b>Conferir quadro de cargas e unifilar</b> e <b>Levantar materiais</b>.</li>
+<li>Crie vistas, monte pranchas com vistas e tabelas, preencha o carimbo e gere o PDF.</li>
+<li>Compatibilize com as outras disciplinas (ClashBIM) e emita.</li>
+</ol>
+<div style="clear:both"></div>
+
+<h2>4. Arquitetura</h2>
+<h3>Paredes</h3>
+<ul>
+<li><b>Parede</b>: clique o ponto, aponte a direção, digite o comprimento e Enter. Backspace volta um trecho. A barra de opções escolhe a linha de desenho (eixo ou face).</li>
+<li><b>Retângulo</b>: quatro paredes; com «Medida interna», as medidas digitadas são as internas.</li>
+<li><b>Eixo</b>: linha de referência que aparece em todos os pavimentos. <b>Tipos de parede</b>: mudar a espessura de um tipo muda todas as paredes dele.</li>
+<li>Com a parede selecionada: clique nas cotas azuis para mudar medidas, arraste o meio para deslocar ou a ponta para esticar. As cotas azuis não são impressas.</li>
+<li>Edição (aba <b>Editar</b>): Aparar/estender, Unir cantos, Alinhar, Paralela, Dividir, Espelhar, Espelhar ↔ e Espelhar ↕. Apoio: Medir e Filtrar seleção.</li>
+</ul>
+<h3>Portas, janelas e ambientes</h3>
+<ul>
+<li>Escolha o modelo na barra. A porta abre para o lado do cursor; Tab troca a dobradiça; vermelho indica que não cabe.</li>
+<li>Perto de um canto, digite a distância (ex.: <code>0,15</code>) e Enter.</li>
+<li>Porta selecionada: cotas para posicionar, setas ⇅ ⇆ para inverter, arraste para outra parede. Copiar uma porta cria o reflexo dela, como num espelho.</li>
+<li><b>Ambiente</b>: nomeia o cômodo e define o uso; a área útil aparece. Marque «cozinha/serviço» onde for o caso: o Auto-circuitar separa essas tomadas.</li>
+</ul>
+<h3>Estrutura (só desenho)</h3>
+<ul>
+<li><b>Pilar</b> e <b>Sapata</b>: um clique por peça.</li>
+<li><b>Viga</b>: dois cliques, em sequência até Esc. Topo vazio = no pé-direito.</li>
+<li><b>Laje</b>: clique os cantos (Enter ou clique no primeiro fecha) ou use «Um clique no cômodo» na barra.</li>
+<li>Há plantas de <b>Estrutura</b> e <b>Fundações</b>. No isométrico, as camadas Lajes e Fundações começam desligadas.</li>
+</ul>
+<h3>Pavimentos e fundo</h3>
+<p><b>Novo pavimento</b> e <b>Excluir pavimento</b>. <b>Importar DXF ou imagem</b> põe a planta de fundo; <b>Calibrar</b> pede dois pontos e a distância real. Outros formatos estão na aba Importar/Exportar (seção 12).</p>
+
+<h2>5. Pontos elétricos e simbologia</h2>
+<p>Clique no item da paleta e depois na planta. Pontos de parede grudam na face do lado clicado. Altura, potência, tensão e caixa ficam em Propriedades.
+<b>Salvar como item da paleta…</b> guarda a sua configuração em «Meus itens». Botão direito marca favorito.</p>
+<table>
+<tr><th>Aba</th><th>Conteúdo principal</th></tr>
+<tr><td>Tomadas</td><td>Uso geral, aparelhos (geladeira, lavadora, micro-ondas…), especiais (USB, piso, externa), pontos de força (chuveiro, cooktop, ar-condicionado, bomba, portão…)</td></tr>
+<tr><td>Comandos</td><td>Interruptores simples, paralelo, intermediário e dimmer; conjuntos com tomada; sensor, fotocélula, minuteria; pulsador, campainha, inteligente, controle de ventilador</td></tr>
+<tr><td>Iluminação</td><td>Teto, parede, externa e piso, ventiladores e emergência</td></tr>
+<tr><td>Distribuição, Entrada, Dados, Solar, Aterramento</td><td>Quadros e caixas, padrão de entrada e medição, dados, equipamentos solares, aterramento e SPDA</td></tr>
+</table>
+<p><b>Simbologia:</b> segue primeiro a ABNT, pelas tabelas da NBR 5444. Tomada baixa, média e alta são o triângulo vazio, meio cheio e cheio; interruptor de 1, 2 e 3 seções, o círculo vazio, dividido em 2 e em 3.
+No eletroduto, o traço do condutor diz a função: fase cruza a linha, neutro cruza com gancho, retorno fica de um lado só, proteção (PE) de um lado com barra. Em cima vai o número do circuito e embaixo a seção; 1,5 mm² e o eletroduto de 20 mm não levam indicação.
+A NBR 5444 está cancelada desde 2014 e foi conferida em material de ensino, não no texto original. Símbolos que não estão nas tabelas dela (USB, dimmer, plafon, ventilador, dados, solar, DPS, padrão de entrada e outros) levam asterisco na tabela de simbologia: explique-os na legenda.</p>
+<p><b>Padrão de entrada</b> (aba Entrada): informe fases, tensão, disjuntor, condutor e terra da concessionária. O cálculo compara esses dados com o quadro e dimensiona o alimentador pelo disjuntor do padrão.</p>
+<p><b>Caixa de teto:</b> clique no meio do cômodo. A menos de cerca de 0,8 m de uma parede ela vira caixa de parede e não serve de passagem. A caixa lançada à mão nasce 4x2; troque nas propriedades se quiser octogonal 4x4.</p>
+<p><b>Confira as potências iniciais.</b> Luzes de teto vêm com 100 VA; as de parede e externas (inclusive refletor e poste) com 9 VA. Se mudar a potência de um aparelho, confira o módulo de tomada.</p>
+<p><b>Editar catálogo</b> (aba Elétrica) cria uma cópia editável do catálogo e mostra onde ela está.</p>
+
+<h2>6. Eletrodutos, interruptores e caminho</h2>
+<ul>
+<li><b>Ligar interruptor</b> (comando <code>li</code>): clique nos pontos de luz e por fim no interruptor. A janela que abre escolhe o tipo (simples, de seções, paralelo, intermediário) e confere se o interruptor recebe energia. Sem isto, o retorno não entra na fiação.</li>
+<li><b>Ligar seleção</b> liga as luzes e interruptores já selecionados sem mudar o tipo; <b>Desfazer comando</b> separa.</li>
+<li><b>Lançar automático</b>: refaz os eletrodutos automáticos e mantém os editados à mão. Cada circuito sai separado do quadro. Ao terminar, aponta falhas e sugere ligações.</li>
+<li>O quadro só sai para um ponto de luz ou caixa de teto. O que ficar sem caminho aparece em Avisos, com o cômodo.</li>
+<li><b>Verificar caminho</b> (comando <code>vc</code>): confere se cada tomada chega ao quadro, se cada luz fecha o circuito com o interruptor energizado e se padrão, medição e quadros estão ligados. Com itens selecionados, confere só eles, e sugere o que ligar.</li>
+<li><b>Dividir caixa</b> (comando <code>dc</code>): quando uma caixa passa do limite de eletrodutos, clique onde quer a caixa nova e marque os que passam para ela.</li>
+<li><b>Eletroduto manual</b>: clique origem e destino. Clique numa curva e arraste os quadradinhos para ajustar. <b>Apagar automáticos</b> limpa os gerados.</li>
+<li><b>Avisos</b>: lista os problemas; um clique leva ao item. <b>Relação de cabos</b>: metragens (curva mais descidas), com exportação CSV.</li>
+</ul>
+
+<h2>7. Circuitos, quadro de cargas e unifilar</h2>
+<figure><img src="imagens/02-circuitos.png" alt="Painel de circuitos depois de Testar todos"><figcaption>Painel de circuitos depois de «Testar todos».</figcaption></figure>
+<table>
+<tr><th>Botão</th><th>Faz</th></tr>
+<tr><td>Auto-circuitar</td><td>Agrupa os pontos sem circuito. Ponto de 220 V em sistema 127/220 vai para circuito entre fases; ponto acima de 10 A tem circuito próprio. Circuitos já criados ficam como estão; remova-os para reagrupar.</td></tr>
+<tr><td>Atribuir à seleção…</td><td>Põe os pontos selecionados num circuito.</td></tr>
+<tr><td>Testar selecionado(s) / Testar todos</td><td>Corrente, disjuntor, seção, queda de tensão, DR e continuidade pelo caminho dos eletrodutos.</td></tr>
+<tr><td>Conferir quadro de cargas e unifilar</td><td>Abre a demanda da entrada, o quadro de cargas e o unifilar, com prévia (também pelo botão «Demanda e documentos…» do painel).</td></tr>
+<tr><td>Parâmetros…</td><td>Dados elétricos do projeto, fatores de demanda e limite de eletrodutos por caixa (inicial: 6, critério de projeto).</td></tr>
+<tr><td>Quadro…</td><td>Nome, fases, alimentador (comprimento digitado vale mais que o desenhado) e IDR geral.</td></tr>
+<tr><td>Remover</td><td>Exclui os circuitos escolhidos.</td></tr>
+</table>
+<figure><img src="imagens/07-quadro-de-cargas.png" alt="Janela de demanda, quadro de cargas e unifilar"><figcaption>Demanda da entrada, quadro de cargas e unifilar.</figcaption></figure>
+<ul>
+<li><b>Demanda da entrada</b>: método da Light (RECON-BT 2026, Seção A, entrada individual). Escolha a classe de cada circuito de carga específica; sem classe, ela entra a 100 % e o programa avisa.</li>
+<li><b>Quadro de cargas</b>: carga por fase, correntes, proteção, condutores, queda, DR, desequilíbrio e posições, com a reserva exigida. Exporta PDF (quadro e unifilar em A3), Excel e CSV.</li>
+<li><b>Unifilar</b>: desenho do quadro com os circuitos; quadro ou circuito inválido sai marcado.</li>
+</ul>
+<p>«Válido» quer dizer que atende os critérios verificados, <b>não</b> a norma inteira. A continuidade é a do desenho, não um ensaio.
+Fator de demanda não definido conta como 1,00. Fator de agrupamento é o que você preencher.</p>
+
+<h2>8. Materiais e orçamento</h2>
+<figure><img src="imagens/03-materiais.png" alt="Lista de materiais"><figcaption>Lista de materiais.</figcaption></figure>
+<ul>
+<li><b>Levantar materiais</b>: abre a lista com as peças dos pontos, cabos, eletrodutos e proteções; exporta XLSX e CSV.</li>
+<li><b>Cadastro de peças</b>: descrição, código, preço e composição de cada ponto; exporta e importa Excel. Escreva preços como <code>1500</code> ou <code>1,50</code>. Os preços valem para este computador.</li>
+<li><b>Regras do projeto</b>: sobra de eletroduto e acessórios (luva, curva, abraçadeira).</li>
+<li>O orçamento (aba Tabelas) multiplica a lista pelos preços do cadastro. Item sem preço não soma e o total é marcado como parcial. Mão de obra, impostos e BDI não entram.</li>
+<li>Não são calculados: ramal de entrada, aterramento e a estrutura. Pulsador, campainha, interruptor inteligente e controle de ventilador não têm fiação calculada.</li>
+</ul>
+
+<h2>9. Tabelas</h2>
+<figure><img src="imagens/06-tabelas.png" alt="Janela Tabelas do projeto"><figcaption>Janela «Tabelas do projeto», com a prévia da simbologia.</figcaption></figure>
+<p>A aba <b>Tabelas</b> abre a janela das tabelas do projeto. Clique numa para ver; marque as que vão para a prancha, escolha a prancha (ou «Prancha nova») e clique em <b>Inserir em prancha</b>. Tudo entra num só passo de desfazer.</p>
+<table>
+<tr><th>Tabela</th><th>O que traz</th></tr>
+<tr><td>Quadro de cargas (uma por quadro)</td><td>Circuitos, cargas por fase, Ib, proteção, condutores, queda, DR, total, resumo e notas</td></tr>
+<tr><td>Dimensionamento dos circuitos</td><td>Ib, In, Iz, seções, comprimento, queda de tensão, DR e situação</td></tr>
+<tr><td>Proteção e alimentadores</td><td>Correntes por fase, geral, IDR, alimentador, queda total e posições</td></tr>
+<tr><td>Demanda da entrada</td><td>Parcelas da Light, depois de preenchida em «Conferir quadro de cargas e unifilar»</td></tr>
+<tr><td>Eletrodutos e ocupação</td><td>Trecho, circuitos, condutores, comprimento, diâmetro e ocupação</td></tr>
+<tr><td>Resumo de cabos, Cabos por circuito</td><td>Metros por função, seção e cor, com a sobra de compra</td></tr>
+<tr><td>Parâmetros de cálculo, Avisos do cálculo</td><td>O que foi adotado e o que o cálculo apontou</td></tr>
+<tr><td>Lista de materiais, Orçamento de materiais</td><td>Peças por grupo; no orçamento, preço, subtotal e total</td></tr>
+<tr><td>Simbologia</td><td>Cada símbolo usado, com descrição, altura e quantidade, mais eletrodutos, condutores e anotações</td></tr>
+</table>
+<ul>
+<li>A prancha guarda só qual tabela vai em cada janela: o conteúdo é refeito sempre, e a tabela acompanha o projeto.</li>
+<li>O programa procura lugar livre sem cobrir desenho nem carimbo. O que não cabe vai para outra prancha; tabela maior que a folha é dividida em partes «(continuação)».</li>
+<li>Selecionada na prancha, a tabela mostra no painel: tabela, posição, largura, altura, título, <b>Ajustar altura à tabela</b> e, se ficou cortada, <b>Continuar em outra janela</b>. A tabela cortada também é avisada antes do PDF.</li>
+<li>Duplo clique numa tabela da prancha abre a janela Tabelas nela. Mudar a largura quebra o texto das células.</li>
+<li>O diagrama unifilar é desenho, não tabela: continua no PDF próprio da seção 7.</li>
+</ul>
+
+<h2>10. Vistas</h2>
+<figure><img src="imagens/04-isometrico.png" alt="Vista isométrica"><figcaption>Vista isométrica.</figcaption></figure>
+<table>
+<tr><th>Botão</th><th>Como usar</th></tr>
+<tr><td>Isométrico</td><td>Na barra: canto, paredes (cortadas, inteiras, transparentes), altura do corte e o que fazer com a instalação atrás das paredes. Fora dos quatro cantos, só as verticais saem em escala.</td></tr>
+<tr><td>Perspectiva</td><td>Como o isométrico, com campo de visão.</td></tr>
+<tr><td>Orbitar</td><td>Gira o modelo com o mouse no isométrico ou na perspectiva (comando <code>ob</code>; Esc encerra). Também arrastando com Shift e o botão do meio.</td></tr>
+<tr><td>Planta</td><td>Nova vista de planta; a disciplina é escolhida no painel.</td></tr>
+<tr><td>Elevação de parede</td><td>Clique junto à parede, do lado da face que quer ver.</td></tr>
+<tr><td>Elevações do ambiente</td><td>Clique dentro do ambiente: uma vista por face.</td></tr>
+<tr><td>Fachadas</td><td>Cria Frente, Fundos, Esquerda e Direita; o painel permite outro ângulo.</td></tr>
+<tr><td>Corte</td><td>Três cliques: começo da linha, fim e o lado que se olha (na distância até onde quer ver). A linha some se a camada Eixos for desligada.</td></tr>
+</table>
+<p>Cada vista é independente, pode ir para várias pranchas e se atualiza com o projeto. <b>PDF da vista</b> exporta só o desenho.</p>
+
+<h2>11. Pranchas e PDF</h2>
+<figure><img src="imagens/05-prancha.png" alt="Prancha com tabelas e carimbo"><figcaption>Prancha com o quadro de cargas e as tabelas de circuitos, com a primeira selecionada.</figcaption></figure>
+<ol>
+<li><b>Nova prancha</b> (a primeira é A3 deitada); o painel muda formato e margens.</li>
+<li><b>Janela de planta</b>, <b>Inserir vista</b> ou <b>Inserir tabelas</b>. Na vista aberta, <b>Colocar na prancha</b>.</li>
+<li>Arraste a janela e as alças; setas movem 1 mm, Shift+setas 10 mm; Alt desliga o encaixe. Duplo clique move o desenho dentro da janela.</li>
+<li>No painel: vista, escala, posição, título, norte e escala gráfica.</li>
+<li><b>Editar carimbo</b>: dados da obra, logotipo e revisões (cada prancha tem as suas). O campo de conteúdo inclui os títulos das tabelas.</li>
+<li><b>PDF desta</b>, <b>de algumas</b> ou <b>de todas</b>. Imprima em 100 %, sem «ajustar à página».</li>
+</ol>
+<p>Toda folha sai com a marca «PRÉVIA — parte elétrica incompleta. Não usar para obra.».</p>
+
+<h2>12. Importar, exportar e outros programas</h2>
+<table>
+<tr><th>Formato</th><th>Entra</th><th>Sai</th></tr>
+<tr><td>DWG, DXF</td><td>Como fundo. DWG precisa de conversor: ODA ou CADCraft (lê e grava) ou o do ArchBIM/TubulaçãoBIM (só lê)</td><td>Sim</td></tr>
+<tr><td>IFC</td><td>Paredes entram prontas</td><td>Sim</td></tr>
+<tr><td>PDF, SVG, imagem</td><td>Como imagem, sem captura de pontos</td><td>PDF</td></tr>
+<tr><td>OBJ, GLB, STL (malha 3D)</td><td>Não</td><td>Sim</td></tr>
+<tr><td>Planilha (XLSX, CSV)</td><td>Cadastro de peças</td><td>Lista de materiais, quadro de cargas, cabos</td></tr>
+</table>
+<ul>
+<li><b>ArchBIM</b> e <b>TubulaçãoBIM</b>: envio e recebimento direto, com a «Ponte de IA (MCP)» ligada no outro programa; sem ela, pela pasta de troca <code>Documentos\ArchBIM\Troca</code>. <b>Receber da troca</b> e <b>Abrir pasta</b> na mesma aba.</li>
+<li><b>EstrutCALC</b>: lê o <code>.ecalc</code>. <b>ClashBIM</b>: envia o IFC para a compatibilização.</li>
+<li>Receber de novo não move o que mudou lá: uma parede deslocada na origem entra como nova.</li>
+<li>Sem suporte: RVT/RFA, PLN, NWD, DWF, DGN. SKP passa pelo ArchBIM.</li>
+</ul>
+
+<h2>13. Arquivos, modelos e recuperação</h2>
+<ul>
+<li>Projetos são arquivos <code>.ebim</code>. Ao salvar por cima, a versão anterior fica no <code>.bak</code>.</li>
+<li><b>Virar modelo</b> guarda o projeto atual; <b>De modelo</b> começa um novo a partir dele.</li>
+<li>A recuperação grava a cada 60 s; depois de um fechamento anormal, o programa oferece recuperar.</li>
+<li>Erros inesperados ficam em <code>%LOCALAPPDATA%\EletricaBIM\erros.log</code> (ou na pasta que a mensagem indicar).</li>
+<li>Não abra o programa duas vezes para editar o cadastro de peças.</li>
+</ul>
+
+<h2>14. Comandos digitados</h2>
+<table>
+<tr><th>Comando (atalho)</th><th>Faz</th><th>Comando (atalho)</th><th>Faz</th></tr>
+<tr><td>selecionar (se, esc)</td><td>Selecionar</td><td>ambiente (am)</td><td>Nomear ambiente</td></tr>
+<tr><td>parede (pa)</td><td>Parede</td><td>mover (m)</td><td>Mover</td></tr>
+<tr><td>retangulo (rec)</td><td>Retângulo de paredes</td><td>copiar (co, cp)</td><td>Copiar</td></tr>
+<tr><td>eixo (ex)</td><td>Eixo de referência</td><td>girar (gi, ro)</td><td>Girar</td></tr>
+<tr><td>aparar (tr)</td><td>Aparar ou estender</td><td>apagar (e, ap, excluir)</td><td>Apagar</td></tr>
+<tr><td>unir (un)</td><td>Unir cantos</td><td>calibrar (ca)</td><td>Calibrar fundo</td></tr>
+<tr><td>alinhar (al)</td><td>Alinhar parede</td><td>desfazer (u, desf)</td><td>Desfazer</td></tr>
+<tr><td>paralela (pr)</td><td>Parede paralela</td><td>refazer (rf)</td><td>Refazer</td></tr>
+<tr><td>dividir (dv)</td><td>Dividir parede</td><td>orbitar (ob)</td><td>Orbitar no isométrico ou na perspectiva</td></tr>
+<tr><td>dividircaixa (dc)</td><td>Dividir caixa cheia</td><td>enquadrar (z)</td><td>Enquadrar tudo</td></tr>
+<tr><td>pilar (pi)</td><td>Lançar pilar</td><td>salvar (sv)</td><td>Salvar</td></tr>
+<tr><td>sapata (sp)</td><td>Lançar sapata</td><td>orto (or)</td><td>Ligar ou desligar ortogonal</td></tr>
+<tr><td>viga (vg)</td><td>Lançar viga</td><td>grade (gr)</td><td>Ligar ou desligar snap de grade</td></tr>
+<tr><td>laje (lj)</td><td>Desenhar laje pelo contorno</td><td>snap (sn)</td><td>Ligar ou desligar snaps</td></tr>
+<tr><td>lajecomodo (lc)</td><td>Laje no cômodo, com um clique</td><td>eletroduto (el)</td><td>Eletroduto manual</td></tr>
+<tr><td>espelhar (es)</td><td>Espelhar</td><td>lancareletrodutos (la)</td><td>Lançar eletrodutos automaticamente</td></tr>
+<tr><td>espelharh (eh)</td><td>Espelhar ↔ (esquerda e direita)</td><td>apagarautomaticos</td><td>Apagar eletrodutos automáticos</td></tr>
+<tr><td>espelharv (ev)</td><td>Espelhar ↕ (cima e baixo)</td><td>ligarinterruptor (li)</td><td>Ligar interruptor aos pontos de luz</td></tr>
+<tr><td>medir (md)</td><td>Medir</td><td>verificarcaminho (vc)</td><td>Verificar caminho até o quadro</td></tr>
+<tr><td>filtrar (fi)</td><td>Filtrar seleção</td><td>comando (cm)</td><td>Ligar interruptores às luzes selecionadas</td></tr>
+<tr><td>porta (po)</td><td>Porta</td><td>descomandar</td><td>Desfazer o comando dos itens selecionados</td></tr>
+<tr><td>janela (ja)</td><td>Janela</td><td></td><td></td></tr>
+</table>
+
+<h2>15. Limites conhecidos</h2>
+<ul>
+<li>Cálculo com tabelas de referência; capacidade de interrupção e curto-circuito não calculados; ramal de entrada e aterramento sem dimensionamento (os dados do padrão são os digitados; o programa só aponta incoerências).</li>
+<li>Demanda só para entrada individual da Light; sem entrada coletiva nem categoria de atendimento. Fogão, forno e cooktop sem classe sugerida.</li>
+<li>Simbologia conferida em material de ensino da NBR 5444 (cancelada), não no texto da norma. Carimbo e linhas são próprios.</li>
+<li>Orçamento só de materiais, com preços do cadastro deste computador.</li>
+<li>O unifilar não entra nas pranchas; tem PDF próprio.</li>
+<li>Lançar automático não garante o menor número de cruzamentos e pode deixar caixas acima do limite (ele avisa). Depois de dividir uma caixa, um novo lançamento pode lotá-la de novo.</li>
+<li>Mudar o pé-direito não move luzes nem eletrodutos; depois de mudar a planta, relance.</li>
+<li>Rótulos podem se sobrepor nas plantas, elevações e isométricos. Confira o PDF antes de entregar.</li>
+<li>Fachada mostra só o que fica fora dos cômodos, sem eletrodutos; o corte não anota condutores nem desenha terreno ou hachura.</li>
+<li>Viga e pilar não se recortam; laje sem abertura; estrutura fora da lista de materiais.</li>
+<li>Projetos grandes (cerca de 150 pontos) ficam lentos no isométrico (alguns segundos por mudança).</li>
+<li>Antes de distribuir o programa a terceiros, falta garantir a oferta do código-fonte do Qt e das demais bibliotecas.</li>
+</ul>
+<p>A lista completa, versão por versão, está em <code>codigo-fonte\docs\</code> (arquivos <code>conferencia-*.md</code>, <code>simbologia-abnt.md</code> e <code>tabelas-nas-pranchas-2026-12-14.md</code>).</p>
+
+</body>
+</html>

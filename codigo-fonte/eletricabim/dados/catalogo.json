@@ -1,0 +1,2477 @@
+{
+ "versao": 1,
+ "elementos": [
+  {
+   "id": "tomada",
+   "nome": "Tomada",
+   "categoria": "Tomadas",
+   "ifc": "IfcOutlet",
+   "montagem": "parede",
+   "simbolo": "tomada",
+   "descricao": "Tomada 2P+T (NBR 14136). Altura ao centro.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 0.3,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    },
+    {
+     "key": "postos",
+     "rotulo": "Postos",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "key": "modulo",
+     "rotulo": "Módulo",
+     "tipo": "escolha",
+     "padrao": "10 A",
+     "opcoes": [
+      "10 A",
+      "20 A"
+     ]
+    },
+    {
+     "key": "acessorio",
+     "rotulo": "Acessório",
+     "tipo": "escolha",
+     "padrao": "Nenhum",
+     "opcoes": [
+      "Nenhum",
+      "USB"
+     ]
+    },
+    {
+     "key": "local",
+     "rotulo": "Instalação",
+     "tipo": "escolha",
+     "padrao": "Parede",
+     "opcoes": [
+      "Parede",
+      "Piso",
+      "Externa com tampa"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (VA)",
+     "tipo": "float",
+     "padrao": 100.0,
+     "min": 0,
+     "max": 20000,
+     "passo": 50
+    },
+    {
+     "key": "tipo_circuito",
+     "rotulo": "Tipo",
+     "tipo": "escolha",
+     "padrao": "TUG",
+     "opcoes": [
+      "TUG",
+      "TUE"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "tomada_media",
+   "nome": "Tomada média",
+   "categoria": "Tomadas",
+   "ifc": "IfcOutlet",
+   "montagem": "parede",
+   "simbolo": "tomada_m",
+   "descricao": "Bancadas e pias — 1,10 m.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    },
+    {
+     "key": "postos",
+     "rotulo": "Postos",
+     "tipo": "int",
+     "padrao": 2,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "key": "modulo",
+     "rotulo": "Módulo",
+     "tipo": "escolha",
+     "padrao": "10 A",
+     "opcoes": [
+      "10 A",
+      "20 A"
+     ]
+    },
+    {
+     "key": "acessorio",
+     "rotulo": "Acessório",
+     "tipo": "escolha",
+     "padrao": "Nenhum",
+     "opcoes": [
+      "Nenhum",
+      "USB"
+     ]
+    },
+    {
+     "key": "local",
+     "rotulo": "Instalação",
+     "tipo": "escolha",
+     "padrao": "Parede",
+     "opcoes": [
+      "Parede",
+      "Piso",
+      "Externa com tampa"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (VA)",
+     "tipo": "float",
+     "padrao": 600.0,
+     "min": 0,
+     "max": 20000,
+     "passo": 50
+    },
+    {
+     "key": "tipo_circuito",
+     "rotulo": "Tipo",
+     "tipo": "escolha",
+     "padrao": "TUG",
+     "opcoes": [
+      "TUG",
+      "TUE"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "tomada_alta",
+   "nome": "Tomada alta",
+   "categoria": "Tomadas",
+   "ifc": "IfcOutlet",
+   "montagem": "parede",
+   "simbolo": "tomada_a",
+   "descricao": "Ar-condicionado, chuveiro etc. — 2,00 m.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.0,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x4",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    },
+    {
+     "key": "postos",
+     "rotulo": "Postos",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "key": "modulo",
+     "rotulo": "Módulo",
+     "tipo": "escolha",
+     "padrao": "10 A",
+     "opcoes": [
+      "10 A",
+      "20 A"
+     ]
+    },
+    {
+     "key": "acessorio",
+     "rotulo": "Acessório",
+     "tipo": "escolha",
+     "padrao": "Nenhum",
+     "opcoes": [
+      "Nenhum",
+      "USB"
+     ]
+    },
+    {
+     "key": "local",
+     "rotulo": "Instalação",
+     "tipo": "escolha",
+     "padrao": "Parede",
+     "opcoes": [
+      "Parede",
+      "Piso",
+      "Externa com tampa"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (VA)",
+     "tipo": "float",
+     "padrao": 1500.0,
+     "min": 0,
+     "max": 20000,
+     "passo": 50
+    },
+    {
+     "key": "tipo_circuito",
+     "rotulo": "Tipo",
+     "tipo": "escolha",
+     "padrao": "TUE",
+     "opcoes": [
+      "TUG",
+      "TUE"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "220",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "ponto_forca",
+   "nome": "Ponto de força",
+   "categoria": "Tomadas",
+   "ifc": "IfcOutlet",
+   "montagem": "parede",
+   "simbolo": "forca",
+   "descricao": "Saída de fio para ligação direta de um aparelho. Potência inicial para conferir.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.2,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    },
+    {
+     "key": "aparelho",
+     "rotulo": "Aparelho",
+     "tipo": "escolha",
+     "padrao": "Chuveiro",
+     "opcoes": [
+      "Chuveiro",
+      "Torneira elétrica",
+      "Cooktop",
+      "Aquecedor",
+      "Ar-condicionado",
+      "Bomba",
+      "Portão"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (VA)",
+     "tipo": "float",
+     "padrao": 5500.0,
+     "min": 0,
+     "max": 30000,
+     "passo": 50
+    },
+    {
+     "key": "tipo_circuito",
+     "rotulo": "Tipo",
+     "tipo": "escolha",
+     "padrao": "TUE",
+     "opcoes": [
+      "TUE"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "220",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "interruptor",
+   "nome": "Interruptor",
+   "categoria": "Comandos",
+   "ifc": "IfcSwitchingDevice",
+   "montagem": "parede",
+   "simbolo": "interruptor",
+   "descricao": "Simples, paralelo ou intermediário — 1,10 m.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    },
+    {
+     "key": "teclas",
+     "rotulo": "Teclas",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "key": "funcao",
+     "rotulo": "Função",
+     "tipo": "escolha",
+     "padrao": "Simples",
+     "opcoes": [
+      "Simples",
+      "Paralelo",
+      "Intermediário",
+      "Dimmer"
+     ]
+    },
+    {
+     "key": "comanda",
+     "rotulo": "Comanda (pontos)",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ],
+   "comando": true
+  },
+  {
+   "id": "interruptor_tomada",
+   "nome": "Interruptor com tomada",
+   "categoria": "Comandos",
+   "ifc": "IfcSwitchingDevice",
+   "montagem": "parede",
+   "simbolo": "interruptor_tomada",
+   "descricao": "Conjunto: comanda luzes e é também tomada.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    },
+    {
+     "key": "teclas",
+     "rotulo": "Teclas",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "key": "funcao",
+     "rotulo": "Função",
+     "tipo": "escolha",
+     "padrao": "Simples",
+     "opcoes": [
+      "Simples",
+      "Paralelo",
+      "Intermediário"
+     ]
+    },
+    {
+     "key": "comanda",
+     "rotulo": "Comanda (pontos)",
+     "tipo": "texto",
+     "padrao": ""
+    },
+    {
+     "key": "postos",
+     "rotulo": "Tomadas",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 2
+    },
+    {
+     "key": "modulo",
+     "rotulo": "Módulo",
+     "tipo": "escolha",
+     "padrao": "10 A",
+     "opcoes": [
+      "10 A",
+      "20 A"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (VA)",
+     "tipo": "float",
+     "padrao": 100.0,
+     "min": 0,
+     "max": 20000,
+     "passo": 50
+    },
+    {
+     "key": "tipo_circuito",
+     "rotulo": "Tipo",
+     "tipo": "escolha",
+     "padrao": "TUG",
+     "opcoes": [
+      "TUG",
+      "TUE"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ],
+   "comando": true
+  },
+  {
+   "id": "sensor_presenca",
+   "nome": "Sensor de presença (parede)",
+   "categoria": "Comandos",
+   "ifc": "IfcSensor",
+   "montagem": "parede",
+   "simbolo": "sensor",
+   "descricao": "Comanda como um interruptor simples e leva neutro.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    }
+   ],
+   "comando": true,
+   "neutro_no_comando": true
+  },
+  {
+   "id": "sensor_presenca_teto",
+   "nome": "Sensor de presença (teto)",
+   "categoria": "Comandos",
+   "ifc": "IfcSensor",
+   "montagem": "teto",
+   "simbolo": "sensor",
+   "descricao": "Comanda como um interruptor simples e leva neutro.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.8,
+     "min": 2.0,
+     "max": 6.0,
+     "passo": 0.05
+    }
+   ],
+   "comando": true,
+   "neutro_no_comando": true
+  },
+  {
+   "id": "fotocelula",
+   "nome": "Fotocélula",
+   "categoria": "Comandos",
+   "ifc": "IfcSensor",
+   "montagem": "parede",
+   "simbolo": "fotocelula",
+   "descricao": "Comanda como um interruptor simples e leva neutro.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.5,
+     "min": 0.0,
+     "max": 4.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    }
+   ],
+   "comando": true,
+   "neutro_no_comando": true
+  },
+  {
+   "id": "minuteria",
+   "nome": "Minuteria",
+   "categoria": "Comandos",
+   "ifc": "IfcSwitchingDevice",
+   "montagem": "parede",
+   "simbolo": "minuteria",
+   "descricao": "Comanda como um interruptor simples e leva neutro.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    }
+   ],
+   "comando": true,
+   "neutro_no_comando": true
+  },
+  {
+   "id": "pulsador",
+   "nome": "Pulsador",
+   "categoria": "Comandos",
+   "ifc": "IfcSwitchingDevice",
+   "montagem": "parede",
+   "simbolo": "pulsador",
+   "descricao": "A fiação dele não é calculada.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    }
+   ],
+   "fiacao_nao_calculada": true
+  },
+  {
+   "id": "campainha",
+   "nome": "Campainha",
+   "categoria": "Comandos",
+   "ifc": "IfcAlarm",
+   "montagem": "parede",
+   "simbolo": "campainha",
+   "descricao": "A fiação dela não é calculada.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.2,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    }
+   ],
+   "fiacao_nao_calculada": true
+  },
+  {
+   "id": "interruptor_inteligente",
+   "nome": "Interruptor inteligente",
+   "categoria": "Comandos",
+   "ifc": "IfcSwitchingDevice",
+   "montagem": "parede",
+   "simbolo": "inteligente",
+   "descricao": "A fiação dele não é calculada.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    }
+   ],
+   "fiacao_nao_calculada": true
+  },
+  {
+   "id": "controle_ventilador",
+   "nome": "Controle de ventilador",
+   "categoria": "Comandos",
+   "ifc": "IfcSwitchingDevice",
+   "montagem": "parede",
+   "simbolo": "controle_ventilador",
+   "descricao": "A fiação dele não é calculada.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.1,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    }
+   ],
+   "fiacao_nao_calculada": true
+  },
+  {
+   "id": "luz_teto",
+   "nome": "Ponto de luz",
+   "categoria": "Iluminação",
+   "ifc": "IfcLightFixture",
+   "montagem": "teto",
+   "simbolo": "luz",
+   "descricao": "Plafon redondo no teto.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura / pé-direito (m)",
+     "tipo": "float",
+     "padrao": 2.8,
+     "min": 2.0,
+     "max": 6.0,
+     "passo": 0.05
+    },
+    {
+     "key": "diametro",
+     "rotulo": "Diâmetro (m)",
+     "tipo": "float",
+     "padrao": 0.25,
+     "min": 0.05,
+     "max": 1.0,
+     "passo": 0.01
+    },
+    {
+     "key": "espessura",
+     "rotulo": "Espessura (m)",
+     "tipo": "float",
+     "padrao": 0.04,
+     "min": 0.01,
+     "max": 0.3,
+     "passo": 0.01
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa na laje (largura, m; mín. 12 cm)",
+     "tipo": "float",
+     "padrao": 0.12,
+     "min": 0.12,
+     "max": 0.4,
+     "passo": 0.01
+    },
+    {
+     "key": "modelo",
+     "rotulo": "Modelo",
+     "tipo": "escolha",
+     "padrao": "Ponto de luz",
+     "opcoes": [
+      "Ponto de luz",
+      "Plafon",
+      "Lustre",
+      "Pendente",
+      "Tubular LED",
+      "Spot embutido",
+      "Trilho",
+      "Fita LED"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Carga de projeto (VA)",
+     "tipo": "float",
+     "padrao": 100.0,
+     "min": 0,
+     "max": 2000,
+     "passo": 1
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "plafon_quadrado",
+   "nome": "Painel LED",
+   "categoria": "Iluminação",
+   "ifc": "IfcLightFixture",
+   "montagem": "teto",
+   "simbolo": "painel",
+   "descricao": "Painel quadrado de embutir ou sobrepor.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura / pé-direito (m)",
+     "tipo": "float",
+     "padrao": 2.8,
+     "min": 2.0,
+     "max": 6.0,
+     "passo": 0.05
+    },
+    {
+     "key": "lado",
+     "rotulo": "Lado (m)",
+     "tipo": "float",
+     "padrao": 0.6,
+     "min": 0.1,
+     "max": 1.5,
+     "passo": 0.05
+    },
+    {
+     "key": "espessura",
+     "rotulo": "Espessura (m)",
+     "tipo": "float",
+     "padrao": 0.03,
+     "min": 0.01,
+     "max": 0.3,
+     "passo": 0.01
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa na laje (largura, m; mín. 12 cm)",
+     "tipo": "float",
+     "padrao": 0.12,
+     "min": 0.12,
+     "max": 0.4,
+     "passo": 0.01
+    },
+    {
+     "key": "instalacao",
+     "rotulo": "Instalação",
+     "tipo": "escolha",
+     "padrao": "Embutir",
+     "opcoes": [
+      "Embutir",
+      "Sobrepor"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Carga de projeto (VA)",
+     "tipo": "float",
+     "padrao": 100.0,
+     "min": 0,
+     "max": 2000,
+     "passo": 1
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "arandela",
+   "nome": "Arandela",
+   "categoria": "Iluminação",
+   "ifc": "IfcLightFixture",
+   "montagem": "parede",
+   "simbolo": "arandela",
+   "descricao": "Luminária de parede.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.0,
+     "min": 0.0,
+     "max": 4.0,
+     "passo": 0.05
+    },
+    {
+     "key": "diametro",
+     "rotulo": "Diâmetro (m)",
+     "tipo": "float",
+     "padrao": 0.15,
+     "min": 0.05,
+     "max": 0.6,
+     "passo": 0.01
+    },
+    {
+     "key": "modelo",
+     "rotulo": "Modelo",
+     "tipo": "escolha",
+     "padrao": "Arandela interna",
+     "opcoes": [
+      "Arandela interna",
+      "Arandela externa",
+      "Balizador",
+      "Refletor",
+      "Poste de jardim",
+      "Luminária de piso",
+      "Fita LED"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (W)",
+     "tipo": "float",
+     "padrao": 9.0,
+     "min": 0,
+     "max": 500,
+     "passo": 1
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "ventilador_teto",
+   "nome": "Ventilador de teto",
+   "categoria": "Iluminação",
+   "ifc": "IfcFan",
+   "montagem": "teto",
+   "simbolo": "ventilador",
+   "descricao": "Comandado como um ponto de luz; caixa reforçada.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.8,
+     "min": 2.0,
+     "max": 6.0,
+     "passo": 0.05
+    },
+    {
+     "key": "luz",
+     "rotulo": "Luminária",
+     "tipo": "escolha",
+     "padrao": "Com luz",
+     "opcoes": [
+      "Com luz",
+      "Sem luz"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Carga de projeto (VA)",
+     "tipo": "float",
+     "padrao": 100.0,
+     "min": 0,
+     "max": 2000,
+     "passo": 1
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "luz_emergencia",
+   "nome": "Luminária de emergência",
+   "categoria": "Iluminação",
+   "ifc": "IfcLightFixture",
+   "montagem": "parede",
+   "simbolo": "emergencia",
+   "descricao": "No circuito de iluminação, sem interruptor.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.2,
+     "min": 0.0,
+     "max": 4.0,
+     "passo": 0.05
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (W)",
+     "tipo": "float",
+     "padrao": 9.0,
+     "min": 0,
+     "max": 500,
+     "passo": 1
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ],
+   "sem_comando": true
+  },
+  {
+   "id": "quadro",
+   "nome": "Quadro de distribuição",
+   "categoria": "Distribuição",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "quadro",
+   "descricao": "QD de embutir/sobrepor com disjuntores.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.5,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "largura",
+     "rotulo": "Largura (m)",
+     "tipo": "float",
+     "padrao": 0.4,
+     "min": 0.2,
+     "max": 1.2,
+     "passo": 0.05
+    },
+    {
+     "key": "altura_q",
+     "rotulo": "Altura do quadro (m)",
+     "tipo": "float",
+     "padrao": 0.5,
+     "min": 0.2,
+     "max": 1.6,
+     "passo": 0.05
+    },
+    {
+     "key": "profundidade",
+     "rotulo": "Profundidade (m)",
+     "tipo": "float",
+     "padrao": 0.12,
+     "min": 0.08,
+     "max": 0.4,
+     "passo": 0.01
+    },
+    {
+     "key": "disjuntores",
+     "rotulo": "Nº de disjuntores",
+     "tipo": "int",
+     "padrao": 12,
+     "min": 1,
+     "max": 48
+    },
+    {
+     "key": "fases",
+     "rotulo": "Fases",
+     "tipo": "escolha",
+     "padrao": "Bifásico",
+     "opcoes": [
+      "Monofásico",
+      "Bifásico",
+      "Trifásico"
+     ]
+    },
+    {
+     "key": "nome_qd",
+     "rotulo": "Identificação",
+     "tipo": "texto",
+     "padrao": "QD-1"
+    }
+   ]
+  },
+  {
+   "id": "caixa_passagem",
+   "nome": "Caixa de passagem",
+   "categoria": "Distribuição",
+   "ifc": "IfcJunctionBox",
+   "montagem": "parede",
+   "simbolo": "caixa",
+   "descricao": "Caixa 4x2, 4x4 ou octogonal.",
+   "params": [
+    {
+     "key": "local",
+     "rotulo": "Local",
+     "tipo": "escolha",
+     "padrao": "parede",
+     "opcoes": [
+      "parede",
+      "teto"
+     ]
+    },
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 2.6,
+     "min": 0.0,
+     "max": 6.0,
+     "passo": 0.05
+    },
+    {
+     "key": "modelo",
+     "rotulo": "Modelo",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4",
+      "Octogonal 4x4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medidor",
+   "nome": "Caixa de medição",
+   "categoria": "Entrada",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "medidor",
+   "descricao": "Medição/ramal de entrada conforme a concessionária.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.5,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "fases",
+     "rotulo": "Fases",
+     "tipo": "escolha",
+     "padrao": "Bifásico",
+     "opcoes": [
+      "Monofásico",
+      "Bifásico",
+      "Trifásico"
+     ]
+    },
+    {
+     "key": "concessionaria",
+     "rotulo": "Concessionária",
+     "tipo": "escolha",
+     "padrao": "Enel",
+     "opcoes": [
+      "Enel",
+      "CPFL",
+      "Cemig",
+      "Neoenergia",
+      "Light",
+      "Copel",
+      "Energisa",
+      "Outra"
+     ]
+    },
+    {
+     "key": "disjuntor_geral",
+     "rotulo": "Disjuntor geral (A)",
+     "tipo": "float",
+     "padrao": 63.0,
+     "min": 10,
+     "max": 400,
+     "passo": 1
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "220",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tomada_rj45",
+   "nome": "Tomada de dados",
+   "categoria": "Dados",
+   "ifc": "IfcCommunicationsAppliance",
+   "montagem": "parede",
+   "simbolo": "rj45",
+   "descricao": "Ponto RJ45 (1 a 3 postos).",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 0.3,
+     "min": 0.0,
+     "max": 3.0,
+     "passo": 0.05
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa",
+     "tipo": "escolha",
+     "padrao": "4x2",
+     "opcoes": [
+      "4x2",
+      "4x4"
+     ]
+    },
+    {
+     "key": "postos",
+     "rotulo": "Postos",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "key": "categoria",
+     "rotulo": "Categoria",
+     "tipo": "escolha",
+     "padrao": "Cat6",
+     "opcoes": [
+      "Cat5e",
+      "Cat6",
+      "Cat6A",
+      "Fibra"
+     ]
+    },
+    {
+     "key": "ponto",
+     "rotulo": "Identificação",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "patch_panel",
+   "nome": "Patch panel",
+   "categoria": "Dados",
+   "ifc": "IfcCommunicationsAppliance",
+   "montagem": "parede",
+   "simbolo": "patch",
+   "descricao": "Painel de conexão 19\".",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.0,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "u",
+     "rotulo": "Altura (U)",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 4
+    },
+    {
+     "key": "portas",
+     "rotulo": "Portas",
+     "tipo": "escolha",
+     "padrao": "24",
+     "opcoes": [
+      "12",
+      "24",
+      "48"
+     ]
+    },
+    {
+     "key": "categoria",
+     "rotulo": "Categoria",
+     "tipo": "escolha",
+     "padrao": "Cat6",
+     "opcoes": [
+      "Cat5e",
+      "Cat6",
+      "Cat6A"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rack",
+   "nome": "Rack",
+   "categoria": "Dados",
+   "ifc": "IfcCommunicationsAppliance",
+   "montagem": "piso",
+   "simbolo": "rack",
+   "descricao": "Rack de parede ou piso 19\".",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Base a partir do piso (m)",
+     "tipo": "float",
+     "padrao": 0.0,
+     "min": 0.0,
+     "max": 2.0,
+     "passo": 0.05
+    },
+    {
+     "key": "u",
+     "rotulo": "Altura (U)",
+     "tipo": "int",
+     "padrao": 12,
+     "min": 4,
+     "max": 48
+    },
+    {
+     "key": "largura",
+     "rotulo": "Largura (m)",
+     "tipo": "float",
+     "padrao": 0.6,
+     "min": 0.5,
+     "max": 0.8,
+     "passo": 0.05
+    },
+    {
+     "key": "profundidade",
+     "rotulo": "Profundidade (m)",
+     "tipo": "float",
+     "padrao": 0.57,
+     "min": 0.3,
+     "max": 1.2,
+     "passo": 0.05
+    },
+    {
+     "key": "equipamentos",
+     "rotulo": "Equipamentos (U ocupados)",
+     "tipo": "int",
+     "padrao": 4,
+     "min": 0,
+     "max": 48
+    },
+    {
+     "key": "nome_rack",
+     "rotulo": "Identificação",
+     "tipo": "texto",
+     "padrao": "RACK-1"
+    }
+   ]
+  },
+  {
+   "id": "ap_wifi",
+   "nome": "Access Point Wi-Fi",
+   "categoria": "Dados",
+   "ifc": "IfcCommunicationsAppliance",
+   "montagem": "teto",
+   "simbolo": "ap",
+   "descricao": "AP de teto (PoE).",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura / pé-direito (m)",
+     "tipo": "float",
+     "padrao": 2.8,
+     "min": 1.5,
+     "max": 8.0,
+     "passo": 0.05
+    },
+    {
+     "key": "diametro",
+     "rotulo": "Diâmetro (m)",
+     "tipo": "float",
+     "padrao": 0.2,
+     "min": 0.1,
+     "max": 0.4,
+     "passo": 0.01
+    },
+    {
+     "key": "padrao",
+     "rotulo": "Padrão",
+     "tipo": "escolha",
+     "padrao": "Wi-Fi 6",
+     "opcoes": [
+      "Wi-Fi 5",
+      "Wi-Fi 6",
+      "Wi-Fi 6E",
+      "Wi-Fi 7"
+     ]
+    },
+    {
+     "key": "poe",
+     "rotulo": "PoE (W)",
+     "tipo": "float",
+     "padrao": 15.0,
+     "min": 0,
+     "max": 90,
+     "passo": 1
+    },
+    {
+     "key": "ponto",
+     "rotulo": "Identificação",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "camera",
+   "nome": "Câmera CFTV",
+   "categoria": "Dados",
+   "ifc": "IfcSensor",
+   "montagem": "teto",
+   "simbolo": "cftv",
+   "descricao": "Câmera IP Dome/Bullet (PoE).",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura / pé-direito (m)",
+     "tipo": "float",
+     "padrao": 2.8,
+     "min": 1.5,
+     "max": 8.0,
+     "passo": 0.05
+    },
+    {
+     "key": "tipo",
+     "rotulo": "Tipo",
+     "tipo": "escolha",
+     "padrao": "Dome",
+     "opcoes": [
+      "Dome",
+      "Bullet"
+     ]
+    },
+    {
+     "key": "resolucao",
+     "rotulo": "Resolução (MP)",
+     "tipo": "escolha",
+     "padrao": "4",
+     "opcoes": [
+      "2",
+      "4",
+      "8"
+     ]
+    },
+    {
+     "key": "poe",
+     "rotulo": "PoE (W)",
+     "tipo": "float",
+     "padrao": 12.0,
+     "min": 0,
+     "max": 60,
+     "passo": 1
+    },
+    {
+     "key": "ponto",
+     "rotulo": "Identificação",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "caixa_telecom",
+   "nome": "Caixa telecom (DG)",
+   "categoria": "Dados",
+   "ifc": "IfcJunctionBox",
+   "montagem": "parede",
+   "simbolo": "caixa_telefone",
+   "descricao": "Distribuidor geral / entrada de telecom.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "largura",
+     "rotulo": "Largura (m)",
+     "tipo": "float",
+     "padrao": 0.4,
+     "min": 0.2,
+     "max": 1.0,
+     "passo": 0.05
+    },
+    {
+     "key": "altura_c",
+     "rotulo": "Altura da caixa (m)",
+     "tipo": "float",
+     "padrao": 0.4,
+     "min": 0.2,
+     "max": 1.0,
+     "passo": 0.05
+    },
+    {
+     "key": "profundidade",
+     "rotulo": "Profundidade (m)",
+     "tipo": "float",
+     "padrao": 0.12,
+     "min": 0.08,
+     "max": 0.3,
+     "passo": 0.01
+    }
+   ]
+  },
+  {
+   "id": "painel_fv",
+   "nome": "Arranjo fotovoltaico",
+   "categoria": "Solar",
+   "ifc": "IfcSolarDevice",
+   "montagem": "piso",
+   "simbolo": "fv",
+   "descricao": "Módulos FV (linhas × colunas), inclinados para o norte.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura da base (m)",
+     "tipo": "float",
+     "padrao": 0.0,
+     "min": 0.0,
+     "max": 30.0,
+     "passo": 0.1
+    },
+    {
+     "key": "linhas",
+     "rotulo": "Linhas",
+     "tipo": "int",
+     "padrao": 1,
+     "min": 1,
+     "max": 10
+    },
+    {
+     "key": "colunas",
+     "rotulo": "Colunas",
+     "tipo": "int",
+     "padrao": 4,
+     "min": 1,
+     "max": 20
+    },
+    {
+     "key": "larg_modulo",
+     "rotulo": "Largura do módulo (m)",
+     "tipo": "float",
+     "padrao": 1.134,
+     "min": 0.5,
+     "max": 1.5,
+     "passo": 0.01
+    },
+    {
+     "key": "alt_modulo",
+     "rotulo": "Comprimento do módulo (m)",
+     "tipo": "float",
+     "padrao": 2.278,
+     "min": 0.8,
+     "max": 2.5,
+     "passo": 0.01
+    },
+    {
+     "key": "inclinacao",
+     "rotulo": "Inclinação (°)",
+     "tipo": "float",
+     "padrao": 15.0,
+     "min": 0.0,
+     "max": 60.0,
+     "passo": 1.0
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência por módulo (Wp)",
+     "tipo": "float",
+     "padrao": 550.0,
+     "min": 100,
+     "max": 800,
+     "passo": 5
+    },
+    {
+     "key": "sistema",
+     "rotulo": "Sistema",
+     "tipo": "escolha",
+     "padrao": "On-grid",
+     "opcoes": [
+      "On-grid",
+      "Off-grid"
+     ]
+    },
+    {
+     "key": "string",
+     "rotulo": "String",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "inversor_ongrid",
+   "nome": "Inversor on-grid",
+   "categoria": "Solar",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "inversor",
+   "descricao": "Inversor conectado à rede.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "sistema",
+     "rotulo": "Sistema",
+     "tipo": "escolha",
+     "padrao": "On-grid",
+     "opcoes": [
+      "On-grid"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (kW)",
+     "tipo": "float",
+     "padrao": 5.0,
+     "min": 0.5,
+     "max": 100,
+     "passo": 0.5
+    },
+    {
+     "key": "fases",
+     "rotulo": "Fases",
+     "tipo": "escolha",
+     "padrao": "Monofásico",
+     "opcoes": [
+      "Monofásico",
+      "Bifásico",
+      "Trifásico"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão CA (V)",
+     "tipo": "escolha",
+     "padrao": "220",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "mppt",
+     "rotulo": "Entradas MPPT",
+     "tipo": "int",
+     "padrao": 2,
+     "min": 1,
+     "max": 6
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "inversor_offgrid",
+   "nome": "Inversor off-grid",
+   "categoria": "Solar",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "inversor",
+   "descricao": "Inversor autônomo com banco de baterias.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "sistema",
+     "rotulo": "Sistema",
+     "tipo": "escolha",
+     "padrao": "Off-grid",
+     "opcoes": [
+      "Off-grid"
+     ]
+    },
+    {
+     "key": "potencia",
+     "rotulo": "Potência (kW)",
+     "tipo": "float",
+     "padrao": 3.0,
+     "min": 0.3,
+     "max": 30,
+     "passo": 0.5
+    },
+    {
+     "key": "tensao_bat",
+     "rotulo": "Tensão do banco (V)",
+     "tipo": "escolha",
+     "padrao": "48",
+     "opcoes": [
+      "12",
+      "24",
+      "48"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão CA (V)",
+     "tipo": "escolha",
+     "padrao": "127",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "circuito",
+     "rotulo": "Circuito",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "banco_baterias",
+   "nome": "Banco de baterias",
+   "categoria": "Solar",
+   "ifc": "IfcElectricFlowStorageDevice",
+   "montagem": "piso",
+   "simbolo": "bateria",
+   "descricao": "Baterias estacionárias ou de lítio.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Base (m)",
+     "tipo": "float",
+     "padrao": 0.0,
+     "min": 0.0,
+     "max": 2.0,
+     "passo": 0.05
+    },
+    {
+     "key": "baterias",
+     "rotulo": "Nº de baterias",
+     "tipo": "int",
+     "padrao": 4,
+     "min": 1,
+     "max": 16
+    },
+    {
+     "key": "tensao_un",
+     "rotulo": "Tensão unitária (V)",
+     "tipo": "escolha",
+     "padrao": "12",
+     "opcoes": [
+      "12",
+      "24",
+      "48"
+     ]
+    },
+    {
+     "key": "ah",
+     "rotulo": "Capacidade (Ah)",
+     "tipo": "float",
+     "padrao": 150.0,
+     "min": 20,
+     "max": 500,
+     "passo": 10
+    },
+    {
+     "key": "tecnologia",
+     "rotulo": "Tecnologia",
+     "tipo": "escolha",
+     "padrao": "Lítio (LiFePO4)",
+     "opcoes": [
+      "Chumbo-ácido",
+      "Lítio (LiFePO4)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "controlador",
+   "nome": "Controlador de carga",
+   "categoria": "Solar",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "controlador",
+   "descricao": "Controlador MPPT (off-grid).",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "corrente",
+     "rotulo": "Corrente (A)",
+     "tipo": "float",
+     "padrao": 60.0,
+     "min": 10,
+     "max": 150,
+     "passo": 5
+    },
+    {
+     "key": "tensao_bat",
+     "rotulo": "Tensão do banco (V)",
+     "tipo": "escolha",
+     "padrao": "48",
+     "opcoes": [
+      "12",
+      "24",
+      "48"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "string_box",
+   "nome": "String box CC",
+   "categoria": "Solar",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "stringbox",
+   "descricao": "Proteção CC: DPS, fusíveis e seccionadora.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "strings",
+     "rotulo": "Nº de strings",
+     "tipo": "int",
+     "padrao": 2,
+     "min": 1,
+     "max": 8
+    },
+    {
+     "key": "tensao_max",
+     "rotulo": "Tensão máx. (V CC)",
+     "tipo": "escolha",
+     "padrao": "1000",
+     "opcoes": [
+      "600",
+      "1000",
+      "1500"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medidor_bi",
+   "nome": "Medidor bidirecional",
+   "categoria": "Solar",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "medidor",
+   "descricao": "Mede consumo e injeção (on-grid).",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "fases",
+     "rotulo": "Fases",
+     "tipo": "escolha",
+     "padrao": "Bifásico",
+     "opcoes": [
+      "Monofásico",
+      "Bifásico",
+      "Trifásico"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "padrao_entrada",
+   "nome": "Padrão de entrada",
+   "categoria": "Entrada",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "piso",
+   "simbolo": "padrao",
+   "descricao": "Poste ou mureta com medição, disjuntor geral, eletroduto e aterramento. Preencha pela tabela da concessionária: o cálculo confere estes valores com o quadro.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Cota do piso (m)",
+     "tipo": "float",
+     "padrao": 0.0,
+     "min": -5.0,
+     "max": 50.0,
+     "passo": 0.05
+    },
+    {
+     "key": "tipo",
+     "rotulo": "Tipo",
+     "tipo": "escolha",
+     "padrao": "Poste",
+     "opcoes": [
+      "Poste",
+      "Mureta"
+     ]
+    },
+    {
+     "key": "altura_poste",
+     "rotulo": "Altura do poste (m)",
+     "tipo": "float",
+     "padrao": 5.0,
+     "min": 3.0,
+     "max": 9.0,
+     "passo": 0.5
+    },
+    {
+     "key": "concessionaria",
+     "rotulo": "Concessionária",
+     "tipo": "escolha",
+     "padrao": "Enel",
+     "opcoes": [
+      "Enel",
+      "CPFL",
+      "Cemig",
+      "Neoenergia",
+      "Light",
+      "Copel",
+      "Energisa",
+      "Equatorial",
+      "RGE",
+      "Celesc",
+      "Outra"
+     ]
+    },
+    {
+     "key": "fases",
+     "rotulo": "Fornecimento",
+     "tipo": "escolha",
+     "padrao": "Bifásico",
+     "opcoes": [
+      "Monofásico",
+      "Bifásico",
+      "Trifásico"
+     ]
+    },
+    {
+     "key": "tensao",
+     "rotulo": "Tensão (V)",
+     "tipo": "escolha",
+     "padrao": "220",
+     "opcoes": [
+      "127",
+      "220",
+      "380"
+     ]
+    },
+    {
+     "key": "disjuntor_geral",
+     "rotulo": "Disjuntor geral (A)",
+     "tipo": "float",
+     "padrao": 63.0,
+     "min": 10,
+     "max": 400,
+     "passo": 1
+    },
+    {
+     "key": "condutor",
+     "rotulo": "Condutor (mm²)",
+     "tipo": "float",
+     "padrao": 16.0,
+     "min": 2.5,
+     "max": 240,
+     "passo": 0.5
+    },
+    {
+     "key": "eletroduto",
+     "rotulo": "Eletroduto (mm)",
+     "tipo": "float",
+     "padrao": 32.0,
+     "min": 16,
+     "max": 100,
+     "passo": 1
+    },
+    {
+     "key": "terra",
+     "rotulo": "Condutor de terra (mm²)",
+     "tipo": "float",
+     "padrao": 16.0,
+     "min": 6,
+     "max": 95,
+     "passo": 1
+    },
+    {
+     "key": "demanda_kva",
+     "rotulo": "Demanda (kVA)",
+     "tipo": "float",
+     "padrao": 0.0,
+     "min": 0,
+     "max": 1000,
+     "passo": 0.5
+    },
+    {
+     "key": "nome_uc",
+     "rotulo": "Unidade consumidora",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "haste_terra",
+   "nome": "Haste de aterramento",
+   "categoria": "Aterramento",
+   "ifc": "IfcBuildingElementProxy",
+   "montagem": "piso",
+   "simbolo": "terra",
+   "descricao": "Haste aço-cobre 5/8\", com caixa de inspeção.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Cota do solo (m)",
+     "tipo": "float",
+     "padrao": 0.0,
+     "min": -5.0,
+     "max": 50.0,
+     "passo": 0.05
+    },
+    {
+     "key": "comprimento",
+     "rotulo": "Comprimento (m)",
+     "tipo": "float",
+     "padrao": 2.4,
+     "min": 1.5,
+     "max": 6.0,
+     "passo": 0.1
+    },
+    {
+     "key": "caixa",
+     "rotulo": "Caixa de inspeção",
+     "tipo": "escolha",
+     "padrao": "Sim",
+     "opcoes": [
+      "Sim",
+      "Não"
+     ]
+    },
+    {
+     "key": "ponto",
+     "rotulo": "Identificação",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "bep",
+   "nome": "BEP (equipotencialização)",
+   "categoria": "Aterramento",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "bep",
+   "descricao": "Barramento de equipotencialização principal.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 0.5,
+     "min": 0.0,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "terminais",
+     "rotulo": "Terminais",
+     "tipo": "int",
+     "padrao": 6,
+     "min": 2,
+     "max": 12
+    },
+    {
+     "key": "secao",
+     "rotulo": "Condutor ao eletrodo (mm²)",
+     "tipo": "escolha",
+     "padrao": "16",
+     "opcoes": [
+      "10",
+      "16",
+      "25",
+      "35",
+      "50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "captor_franklin",
+   "nome": "Captor Franklin",
+   "categoria": "Aterramento",
+   "ifc": "IfcBuildingElementProxy",
+   "montagem": "piso",
+   "simbolo": "captor",
+   "descricao": "Mastro captor de SPDA sobre a cobertura.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Cota da base (m)",
+     "tipo": "float",
+     "padrao": 3.0,
+     "min": 0.0,
+     "max": 60.0,
+     "passo": 0.05
+    },
+    {
+     "key": "mastro",
+     "rotulo": "Altura do mastro (m)",
+     "tipo": "float",
+     "padrao": 2.0,
+     "min": 0.3,
+     "max": 8.0,
+     "passo": 0.1
+    },
+    {
+     "key": "ponto",
+     "rotulo": "Identificação",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "dps",
+   "nome": "DPS",
+   "categoria": "Aterramento",
+   "ifc": "IfcElectricDistributionBoard",
+   "montagem": "parede",
+   "simbolo": "dps",
+   "descricao": "Dispositivo de proteção contra surtos.",
+   "params": [
+    {
+     "key": "altura",
+     "rotulo": "Altura (m)",
+     "tipo": "float",
+     "padrao": 1.5,
+     "min": 0.2,
+     "max": 2.5,
+     "passo": 0.05
+    },
+    {
+     "key": "classe",
+     "rotulo": "Classe",
+     "tipo": "escolha",
+     "padrao": "II",
+     "opcoes": [
+      "I",
+      "I+II",
+      "II",
+      "III"
+     ]
+    },
+    {
+     "key": "uc",
+     "rotulo": "Uc (V)",
+     "tipo": "escolha",
+     "padrao": "275",
+     "opcoes": [
+      "175",
+      "275",
+      "320",
+      "385"
+     ]
+    },
+    {
+     "key": "in_ka",
+     "rotulo": "In 8/20 µs (kA)",
+     "tipo": "float",
+     "padrao": 20.0,
+     "min": 5,
+     "max": 40,
+     "passo": 5
+    },
+    {
+     "key": "iimp_ka",
+     "rotulo": "Iimp 10/350 µs (kA)",
+     "tipo": "float",
+     "padrao": 0.0,
+     "min": 0,
+     "max": 25,
+     "passo": 2.5
+    },
+    {
+     "key": "polos",
+     "rotulo": "Polos",
+     "tipo": "int",
+     "padrao": 3,
+     "min": 1,
+     "max": 4
+    },
+    {
+     "key": "quadro",
+     "rotulo": "Quadro (vazio: o único)",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  },
+  {
+   "id": "caixa_passagem_maior",
+   "nome": "Caixa de passagem grande",
+   "categoria": "Distribuição",
+   "ifc": "IfcJunctionBox",
+   "montagem": "parede",
+   "simbolo": "caixa",
+   "descricao": "Caixas de 10×10 a 100×80 cm, plásticas ou metálicas, de vários fabricantes (dimensões nominais).",
+   "params": [
+    {
+     "key": "local",
+     "rotulo": "Local",
+     "tipo": "escolha",
+     "padrao": "parede",
+     "opcoes": [
+      "parede",
+      "teto"
+     ]
+    },
+    {
+     "key": "altura",
+     "rotulo": "Altura ao centro (m)",
+     "tipo": "float",
+     "padrao": 2.6,
+     "min": 0.0,
+     "max": 6.0,
+     "passo": 0.05
+    },
+    {
+     "key": "material",
+     "rotulo": "Material",
+     "tipo": "escolha",
+     "padrao": "Plástica (PVC antichama)",
+     "opcoes": [
+      "Plástica (PVC antichama)",
+      "Metálica (chapa galvanizada)",
+      "Metálica (chapa pintada)"
+     ]
+    },
+    {
+     "key": "tamanho",
+     "rotulo": "Tamanho (L × A × P)",
+     "tipo": "escolha",
+     "padrao": "20 × 20 × 10 cm",
+     "opcoes": [
+      "10 × 10 × 5 cm",
+      "15 × 15 × 8 cm",
+      "20 × 20 × 10 cm",
+      "30 × 30 × 12 cm",
+      "30 × 30 × 15 cm",
+      "40 × 40 × 15 cm",
+      "40 × 40 × 20 cm",
+      "50 × 50 × 20 cm",
+      "60 × 40 × 20 cm",
+      "60 × 60 × 20 cm",
+      "80 × 60 × 25 cm",
+      "100 × 80 × 30 cm"
+     ]
+    },
+    {
+     "key": "fabricante",
+     "rotulo": "Fabricante",
+     "tipo": "escolha",
+     "padrao": "Genérica",
+     "opcoes": [
+      "Genérica",
+      "Tigre",
+      "Amanco",
+      "Krona",
+      "Daisa",
+      "Steck",
+      "Pial Legrand",
+      "Wetzel",
+      "Cemar"
+     ]
+    },
+    {
+     "key": "montagem",
+     "rotulo": "Montagem",
+     "tipo": "escolha",
+     "padrao": "Embutir",
+     "opcoes": [
+      "Embutir",
+      "Sobrepor"
+     ]
+    },
+    {
+     "key": "ref",
+     "rotulo": "Código no catálogo",
+     "tipo": "texto",
+     "padrao": ""
+    }
+   ]
+  }
+ ]
+}

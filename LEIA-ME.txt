@@ -1,0 +1,22 @@
+EletricaBIM 0.2.0a21 (prévia) - projeto elétrico predial para Windows
+Pasta limpa em 15/12/2026: só a versão atual. Instalador e manual de 15/12/2026.
+
+PRÉVIA: a parte elétrica está incompleta. Não use para obra.
+
+instalador\      EletricaBIM-0.2.0a21-instalador.exe (instala por usuário, sem senha de administrador)
+                 e SHA256.txt
+manual\          Manual_EletricaBIM.pdf e Manual_EletricaBIM.html (o mesmo conteúdo)
+codigo-fonte\    programa, testes, documentos e conferências (docs\), projeto de teste, exemplo, cartas aos
+                 fabricantes (docs\cartas\) (as normas baixadas ficam fora do repositório: direito de redistribuição não conferido)
+
+Não copiados porque são gerados de novo: .venv, build, dist e as pastas __pycache__.
+A pasta original continua em Documentos\EletricaBIM.
+
+Para recompilar (em codigo-fonte, com Python 3.13 e NSIS):
+  python -m venv .venv
+  .venv\Scripts\python.exe -m pip install PySide6 ezdxf shapely numpy pillow openpyxl ifcopenshell pytest pyinstaller
+  .venv\Scripts\python.exe construir.py
+(as versões das bibliotecas não estão fixadas)
+
+Licença: GPL-3.0-or-later. O instalador não tem assinatura digital: no aviso do Windows,
+use "Mais informações" > "Executar assim mesmo".

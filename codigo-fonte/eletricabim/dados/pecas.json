@@ -1,0 +1,1431 @@
+{
+ "pecas": [
+  {
+   "id": "caixa:4x2",
+   "grupo": "Caixas",
+   "descricao": "Caixa de embutir 4x2",
+   "unidade": "un"
+  },
+  {
+   "id": "caixa:4x4",
+   "grupo": "Caixas",
+   "descricao": "Caixa de embutir 4x4",
+   "unidade": "un"
+  },
+  {
+   "id": "caixa:octogonal",
+   "grupo": "Caixas",
+   "descricao": "Caixa octogonal 4x4",
+   "unidade": "un"
+  },
+  {
+   "id": "placa:4x2",
+   "grupo": "Acabamentos",
+   "descricao": "Suporte e placa 4x2",
+   "unidade": "cj"
+  },
+  {
+   "id": "placa:4x4",
+   "grupo": "Acabamentos",
+   "descricao": "Suporte e placa 4x4",
+   "unidade": "cj"
+  },
+  {
+   "id": "tampa:cega",
+   "grupo": "Acabamentos",
+   "descricao": "Tampa cega para caixa de passagem",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:tomada_10A",
+   "grupo": "Módulos",
+   "descricao": "Módulo de tomada 2P+T 10 A",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:tomada_20A",
+   "grupo": "Módulos",
+   "descricao": "Módulo de tomada 2P+T 20 A",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:int_simples",
+   "grupo": "Módulos",
+   "descricao": "Módulo de interruptor simples",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:int_paralelo",
+   "grupo": "Módulos",
+   "descricao": "Módulo de interruptor paralelo",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:int_intermediario",
+   "grupo": "Módulos",
+   "descricao": "Módulo de interruptor intermediário",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:int_dimmer",
+   "grupo": "Módulos",
+   "descricao": "Módulo dimmer",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:ponto",
+   "grupo": "Iluminação",
+   "descricao": "Luminária de teto para ponto de luz (modelo a especificar)",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:painel_led",
+   "grupo": "Iluminação",
+   "descricao": "Painel LED",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:arandela",
+   "grupo": "Iluminação",
+   "descricao": "Luminária arandela",
+   "unidade": "un"
+  },
+  {
+   "id": "acess:bucha_arruela",
+   "grupo": "Acessórios",
+   "descricao": "Bucha e arruela para eletroduto",
+   "unidade": "cj"
+  },
+  {
+   "id": "acess:conector_emenda",
+   "grupo": "Acessórios",
+   "descricao": "Conector de emenda",
+   "unidade": "un"
+  },
+  {
+   "id": "acess:luva",
+   "grupo": "Acessórios",
+   "descricao": "Luva para eletroduto",
+   "unidade": "un"
+  },
+  {
+   "id": "acess:curva",
+   "grupo": "Acessórios",
+   "descricao": "Curva para eletroduto",
+   "unidade": "un"
+  },
+  {
+   "id": "acess:abracadeira",
+   "grupo": "Acessórios",
+   "descricao": "Abraçadeira para eletroduto",
+   "unidade": "un"
+  },
+  {
+   "id": "entrada:caixa_medicao",
+   "grupo": "Entrada",
+   "descricao": "Caixa de medição (conforme padrão da concessionária)",
+   "unidade": "un"
+  },
+  {
+   "id": "entrada:padrao_poste",
+   "grupo": "Entrada",
+   "descricao": "Padrão de entrada em poste (sem a caixa de medição)",
+   "unidade": "cj"
+  },
+  {
+   "id": "entrada:padrao_mureta",
+   "grupo": "Entrada",
+   "descricao": "Padrão de entrada em mureta (sem a caixa de medição)",
+   "unidade": "cj"
+  },
+  {
+   "id": "terra:haste",
+   "grupo": "Aterramento",
+   "descricao": "Haste de aterramento",
+   "unidade": "un"
+  },
+  {
+   "id": "terra:caixa_inspecao",
+   "grupo": "Aterramento",
+   "descricao": "Caixa de inspeção de aterramento",
+   "unidade": "un"
+  },
+  {
+   "id": "terra:bep",
+   "grupo": "Aterramento",
+   "descricao": "Barramento de equipotencialização (BEP)",
+   "unidade": "un"
+  },
+  {
+   "id": "terra:captor",
+   "grupo": "Aterramento",
+   "descricao": "Captor Franklin",
+   "unidade": "un"
+  },
+  {
+   "id": "dados:modulo_rj45",
+   "grupo": "Dados",
+   "descricao": "Módulo de tomada de dados",
+   "unidade": "un"
+  },
+  {
+   "id": "dados:patch_panel",
+   "grupo": "Dados",
+   "descricao": "Patch panel",
+   "unidade": "un"
+  },
+  {
+   "id": "dados:rack",
+   "grupo": "Dados",
+   "descricao": "Rack",
+   "unidade": "un"
+  },
+  {
+   "id": "dados:ap",
+   "grupo": "Dados",
+   "descricao": "Access point Wi-Fi",
+   "unidade": "un"
+  },
+  {
+   "id": "dados:camera",
+   "grupo": "Dados",
+   "descricao": "Câmera de CFTV",
+   "unidade": "un"
+  },
+  {
+   "id": "dados:caixa_telecom",
+   "grupo": "Dados",
+   "descricao": "Caixa de telecomunicações",
+   "unidade": "un"
+  },
+  {
+   "id": "solar:modulo_fv",
+   "grupo": "Solar",
+   "descricao": "Módulo fotovoltaico",
+   "unidade": "un"
+  },
+  {
+   "id": "solar:inversor_ongrid",
+   "grupo": "Solar",
+   "descricao": "Inversor on-grid",
+   "unidade": "un"
+  },
+  {
+   "id": "solar:inversor_offgrid",
+   "grupo": "Solar",
+   "descricao": "Inversor off-grid",
+   "unidade": "un"
+  },
+  {
+   "id": "solar:bateria",
+   "grupo": "Solar",
+   "descricao": "Bateria",
+   "unidade": "un"
+  },
+  {
+   "id": "solar:controlador",
+   "grupo": "Solar",
+   "descricao": "Controlador de carga",
+   "unidade": "un"
+  },
+  {
+   "id": "solar:string_box",
+   "grupo": "Solar",
+   "descricao": "String box CC",
+   "unidade": "un"
+  },
+  {
+   "id": "solar:medidor_bi",
+   "grupo": "Solar",
+   "descricao": "Medidor bidirecional",
+   "unidade": "un"
+  },
+  {
+   "id": "placa:saida_4x2",
+   "grupo": "Acabamentos",
+   "descricao": "Suporte e placa 4x2 com saída de fio",
+   "unidade": "cj"
+  },
+  {
+   "id": "placa:saida_4x4",
+   "grupo": "Acabamentos",
+   "descricao": "Suporte e placa 4x4 com saída de fio",
+   "unidade": "cj"
+  },
+  {
+   "id": "acess:conector_forca",
+   "grupo": "Acessórios",
+   "descricao": "Conector para ligação direta de aparelho",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:sensor_parede",
+   "grupo": "Módulos",
+   "descricao": "Sensor de presença de parede",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:sensor_teto",
+   "grupo": "Módulos",
+   "descricao": "Sensor de presença de teto",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:fotocelula",
+   "grupo": "Módulos",
+   "descricao": "Fotocélula",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:minuteria",
+   "grupo": "Módulos",
+   "descricao": "Minuteria",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:pulsador",
+   "grupo": "Módulos",
+   "descricao": "Módulo pulsador",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:campainha",
+   "grupo": "Módulos",
+   "descricao": "Campainha",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:interruptor_inteligente",
+   "grupo": "Módulos",
+   "descricao": "Interruptor inteligente (modelo a especificar)",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:controle_ventilador",
+   "grupo": "Módulos",
+   "descricao": "Controle de ventilador",
+   "unidade": "un"
+  },
+  {
+   "id": "caixa:ventilador",
+   "grupo": "Caixas",
+   "descricao": "Caixa octogonal reforçada para ventilador",
+   "unidade": "un"
+  },
+  {
+   "id": "ventilador:teto",
+   "grupo": "Iluminação",
+   "descricao": "Ventilador de teto sem luminária (modelo a especificar)",
+   "unidade": "un"
+  },
+  {
+   "id": "ventilador:teto_luz",
+   "grupo": "Iluminação",
+   "descricao": "Ventilador de teto com luminária (modelo a especificar)",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:emergencia",
+   "grupo": "Iluminação",
+   "descricao": "Luminária de emergência",
+   "unidade": "un"
+  },
+  {
+   "id": "modulo:usb",
+   "grupo": "Módulos",
+   "descricao": "Módulo carregador USB",
+   "unidade": "un"
+  },
+  {
+   "id": "placa:piso",
+   "grupo": "Acabamentos",
+   "descricao": "Tampa de piso para tomada",
+   "unidade": "cj"
+  },
+  {
+   "id": "placa:externa",
+   "grupo": "Acabamentos",
+   "descricao": "Placa com tampa de proteção para área externa",
+   "unidade": "cj"
+  },
+  {
+   "id": "luminaria:plafon",
+   "grupo": "Iluminação",
+   "descricao": "Plafon",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:lustre",
+   "grupo": "Iluminação",
+   "descricao": "Lustre",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:pendente",
+   "grupo": "Iluminação",
+   "descricao": "Luminária pendente",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:tubular",
+   "grupo": "Iluminação",
+   "descricao": "Luminária tubular LED com lâmpadas",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:spot",
+   "grupo": "Iluminação",
+   "descricao": "Spot embutido",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:trilho",
+   "grupo": "Iluminação",
+   "descricao": "Trilho com spots",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:fita_led",
+   "grupo": "Iluminação",
+   "descricao": "Fita LED",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:arandela_externa",
+   "grupo": "Iluminação",
+   "descricao": "Arandela para área externa",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:balizador",
+   "grupo": "Iluminação",
+   "descricao": "Balizador",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:refletor",
+   "grupo": "Iluminação",
+   "descricao": "Refletor",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:poste_jardim",
+   "grupo": "Iluminação",
+   "descricao": "Poste de jardim com luminária",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:piso",
+   "grupo": "Iluminação",
+   "descricao": "Luminária de piso",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:fonte_led",
+   "grupo": "Iluminação",
+   "descricao": "Fonte para fita LED",
+   "unidade": "un"
+  },
+  {
+   "id": "luminaria:painel_led_sobrepor",
+   "grupo": "Iluminação",
+   "descricao": "Painel LED de sobrepor",
+   "unidade": "un"
+  }
+ ],
+ "composicoes": {
+  "tomada": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2",
+     "local": "Parede"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4",
+     "local": "Parede"
+    }
+   },
+   {
+    "peca": "modulo:tomada_10A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "10 A"
+    }
+   },
+   {
+    "peca": "modulo:tomada_20A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "20 A"
+    }
+   },
+   {
+    "peca": "placa:piso",
+    "qtd": 1,
+    "quando": {
+     "local": "Piso"
+    }
+   },
+   {
+    "peca": "placa:externa",
+    "qtd": 1,
+    "quando": {
+     "local": "Externa com tampa"
+    }
+   },
+   {
+    "peca": "modulo:usb",
+    "qtd": 1,
+    "quando": {
+     "acessorio": "USB"
+    }
+   }
+  ],
+  "tomada_media": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2",
+     "local": "Parede"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4",
+     "local": "Parede"
+    }
+   },
+   {
+    "peca": "modulo:tomada_10A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "10 A"
+    }
+   },
+   {
+    "peca": "modulo:tomada_20A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "20 A"
+    }
+   },
+   {
+    "peca": "placa:piso",
+    "qtd": 1,
+    "quando": {
+     "local": "Piso"
+    }
+   },
+   {
+    "peca": "placa:externa",
+    "qtd": 1,
+    "quando": {
+     "local": "Externa com tampa"
+    }
+   },
+   {
+    "peca": "modulo:usb",
+    "qtd": 1,
+    "quando": {
+     "acessorio": "USB"
+    }
+   }
+  ],
+  "tomada_alta": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2",
+     "local": "Parede"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4",
+     "local": "Parede"
+    }
+   },
+   {
+    "peca": "modulo:tomada_10A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "10 A"
+    }
+   },
+   {
+    "peca": "modulo:tomada_20A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "20 A"
+    }
+   },
+   {
+    "peca": "placa:piso",
+    "qtd": 1,
+    "quando": {
+     "local": "Piso"
+    }
+   },
+   {
+    "peca": "placa:externa",
+    "qtd": 1,
+    "quando": {
+     "local": "Externa com tampa"
+    }
+   },
+   {
+    "peca": "modulo:usb",
+    "qtd": 1,
+    "quando": {
+     "acessorio": "USB"
+    }
+   }
+  ],
+  "interruptor": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:int_simples",
+    "qtd": {
+     "opcao": "teclas"
+    },
+    "quando": {
+     "funcao": "Simples"
+    }
+   },
+   {
+    "peca": "modulo:int_paralelo",
+    "qtd": {
+     "opcao": "teclas"
+    },
+    "quando": {
+     "funcao": "Paralelo"
+    }
+   },
+   {
+    "peca": "modulo:int_intermediario",
+    "qtd": {
+     "opcao": "teclas"
+    },
+    "quando": {
+     "funcao": "Intermediário"
+    }
+   },
+   {
+    "peca": "modulo:int_dimmer",
+    "qtd": {
+     "opcao": "teclas"
+    },
+    "quando": {
+     "funcao": "Dimmer"
+    }
+   }
+  ],
+  "luz_teto": [
+   {
+    "peca": "caixa:octogonal",
+    "qtd": 1
+   },
+   {
+    "peca": "luminaria:ponto",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Ponto de luz"
+    }
+   },
+   {
+    "peca": "luminaria:plafon",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Plafon"
+    }
+   },
+   {
+    "peca": "luminaria:lustre",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Lustre"
+    }
+   },
+   {
+    "peca": "luminaria:pendente",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Pendente"
+    }
+   },
+   {
+    "peca": "luminaria:tubular",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Tubular LED"
+    }
+   },
+   {
+    "peca": "luminaria:spot",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Spot embutido"
+    }
+   },
+   {
+    "peca": "luminaria:trilho",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Trilho"
+    }
+   },
+   {
+    "peca": "luminaria:fita_led",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Fita LED"
+    }
+   },
+   {
+    "peca": "luminaria:fonte_led",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Fita LED"
+    }
+   }
+  ],
+  "plafon_quadrado": [
+   {
+    "peca": "caixa:octogonal",
+    "qtd": 1
+   },
+   {
+    "peca": "luminaria:painel_led",
+    "qtd": 1,
+    "quando": {
+     "instalacao": "Embutir"
+    }
+   },
+   {
+    "peca": "luminaria:painel_led_sobrepor",
+    "qtd": 1,
+    "quando": {
+     "instalacao": "Sobrepor"
+    }
+   }
+  ],
+  "arandela": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1
+   },
+   {
+    "peca": "luminaria:arandela",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Arandela interna"
+    }
+   },
+   {
+    "peca": "luminaria:arandela_externa",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Arandela externa"
+    }
+   },
+   {
+    "peca": "luminaria:balizador",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Balizador"
+    }
+   },
+   {
+    "peca": "luminaria:refletor",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Refletor"
+    }
+   },
+   {
+    "peca": "luminaria:poste_jardim",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Poste de jardim"
+    }
+   },
+   {
+    "peca": "luminaria:piso",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Luminária de piso"
+    }
+   },
+   {
+    "peca": "luminaria:fita_led",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Fita LED"
+    }
+   },
+   {
+    "peca": "luminaria:fonte_led",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Fita LED"
+    }
+   }
+  ],
+  "caixa_passagem": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "modelo": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "modelo": "4x4"
+    }
+   },
+   {
+    "peca": "caixa:octogonal",
+    "qtd": 1,
+    "quando": {
+     "modelo": "Octogonal 4x4"
+    }
+   },
+   {
+    "peca": "tampa:cega",
+    "qtd": 1
+   }
+  ],
+  "caixa_passagem_maior": [
+   {
+    "peca": "caixa_grande:{material}|{tamanho}|{montagem}",
+    "qtd": 1,
+    "grupo": "Caixas",
+    "unidade": "un",
+    "descricao": "Caixa de passagem {tamanho}, {material}, de {montagem}, com tampa"
+   }
+  ],
+  "quadro": [
+   {
+    "peca": "quadro:{disjuntores}",
+    "qtd": 1,
+    "grupo": "Quadro e proteção",
+    "unidade": "un",
+    "descricao": "Quadro de distribuição para {disjuntores} posições, com barramentos de neutro e PE"
+   }
+  ],
+  "dps": [
+   {
+    "peca": "dps:{classe}",
+    "qtd": {
+     "opcao": "polos"
+    },
+    "grupo": "Quadro e proteção",
+    "unidade": "polo",
+    "descricao": "DPS classe {classe}"
+   }
+  ],
+  "medidor": [
+   {
+    "peca": "entrada:caixa_medicao",
+    "qtd": 1
+   }
+  ],
+  "padrao_entrada": [
+   {
+    "peca": "entrada:padrao_poste",
+    "qtd": 1,
+    "quando": {
+     "tipo": "Poste"
+    }
+   },
+   {
+    "peca": "entrada:padrao_mureta",
+    "qtd": 1,
+    "quando": {
+     "tipo": "Mureta"
+    }
+   }
+  ],
+  "haste_terra": [
+   {
+    "peca": "terra:haste",
+    "qtd": 1
+   },
+   {
+    "peca": "terra:caixa_inspecao",
+    "qtd": 1,
+    "quando": {
+     "caixa": "Sim"
+    }
+   }
+  ],
+  "bep": [
+   {
+    "peca": "terra:bep",
+    "qtd": 1
+   }
+  ],
+  "captor_franklin": [
+   {
+    "peca": "terra:captor",
+    "qtd": 1
+   }
+  ],
+  "tomada_rj45": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "dados:modulo_rj45",
+    "qtd": {
+     "opcao": "postos"
+    }
+   }
+  ],
+  "patch_panel": [
+   {
+    "peca": "dados:patch_panel",
+    "qtd": 1
+   }
+  ],
+  "rack": [
+   {
+    "peca": "dados:rack",
+    "qtd": 1
+   }
+  ],
+  "ap_wifi": [
+   {
+    "peca": "dados:ap",
+    "qtd": 1
+   }
+  ],
+  "camera": [
+   {
+    "peca": "dados:camera",
+    "qtd": 1
+   }
+  ],
+  "caixa_telecom": [
+   {
+    "peca": "dados:caixa_telecom",
+    "qtd": 1
+   }
+  ],
+  "painel_fv": [
+   {
+    "peca": "solar:modulo_fv",
+    "qtd": {
+     "opcao": [
+      "linhas",
+      "colunas"
+     ]
+    }
+   }
+  ],
+  "inversor_ongrid": [
+   {
+    "peca": "solar:inversor_ongrid",
+    "qtd": 1
+   }
+  ],
+  "inversor_offgrid": [
+   {
+    "peca": "solar:inversor_offgrid",
+    "qtd": 1
+   }
+  ],
+  "banco_baterias": [
+   {
+    "peca": "solar:bateria",
+    "qtd": {
+     "opcao": "baterias"
+    }
+   }
+  ],
+  "controlador": [
+   {
+    "peca": "solar:controlador",
+    "qtd": 1
+   }
+  ],
+  "string_box": [
+   {
+    "peca": "solar:string_box",
+    "qtd": 1
+   }
+  ],
+  "medidor_bi": [
+   {
+    "peca": "solar:medidor_bi",
+    "qtd": 1
+   }
+  ],
+  "ponto_forca": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:saida_4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:saida_4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "acess:conector_forca",
+    "qtd": 1
+   }
+  ],
+  "interruptor_tomada": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:int_simples",
+    "qtd": {
+     "opcao": "teclas"
+    },
+    "quando": {
+     "funcao": "Simples"
+    }
+   },
+   {
+    "peca": "modulo:int_paralelo",
+    "qtd": {
+     "opcao": "teclas"
+    },
+    "quando": {
+     "funcao": "Paralelo"
+    }
+   },
+   {
+    "peca": "modulo:int_intermediario",
+    "qtd": {
+     "opcao": "teclas"
+    },
+    "quando": {
+     "funcao": "Intermediário"
+    }
+   },
+   {
+    "peca": "modulo:tomada_10A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "10 A"
+    }
+   },
+   {
+    "peca": "modulo:tomada_20A",
+    "qtd": {
+     "opcao": "postos"
+    },
+    "quando": {
+     "modulo": "20 A"
+    }
+   }
+  ],
+  "sensor_presenca": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:sensor_parede",
+    "qtd": 1
+   }
+  ],
+  "fotocelula": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:fotocelula",
+    "qtd": 1
+   }
+  ],
+  "sensor_presenca_teto": [
+   {
+    "peca": "caixa:octogonal",
+    "qtd": 1
+   },
+   {
+    "peca": "modulo:sensor_teto",
+    "qtd": 1
+   }
+  ],
+  "minuteria": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:minuteria",
+    "qtd": 1
+   }
+  ],
+  "pulsador": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:pulsador",
+    "qtd": 1
+   }
+  ],
+  "interruptor_inteligente": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:interruptor_inteligente",
+    "qtd": 1
+   }
+  ],
+  "controle_ventilador": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "placa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "placa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:controle_ventilador",
+    "qtd": 1
+   }
+  ],
+  "campainha": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x2"
+    }
+   },
+   {
+    "peca": "caixa:4x4",
+    "qtd": 1,
+    "quando": {
+     "caixa": "4x4"
+    }
+   },
+   {
+    "peca": "modulo:campainha",
+    "qtd": 1
+   }
+  ],
+  "ventilador_teto": [
+   {
+    "peca": "caixa:ventilador",
+    "qtd": 1
+   },
+   {
+    "peca": "ventilador:teto_luz",
+    "qtd": 1,
+    "quando": {
+     "luz": "Com luz"
+    }
+   },
+   {
+    "peca": "ventilador:teto",
+    "qtd": 1,
+    "quando": {
+     "luz": "Sem luz"
+    }
+   }
+  ],
+  "luz_emergencia": [
+   {
+    "peca": "caixa:4x2",
+    "qtd": 1
+   },
+   {
+    "peca": "luminaria:emergencia",
+    "qtd": 1
+   }
+  ]
+ }
+}

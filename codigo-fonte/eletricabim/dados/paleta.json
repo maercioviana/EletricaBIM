@@ -1,0 +1,871 @@
+{
+ "itens": [
+  {
+   "id": "tomadas_tomada_simples_10_a",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada simples 10 A",
+   "tipo": "tomada",
+   "params": {
+    "postos": 1,
+    "modulo": "10 A"
+   }
+  },
+  {
+   "id": "tomadas_tomada_dupla_10_a",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada dupla 10 A",
+   "tipo": "tomada",
+   "params": {
+    "postos": 2,
+    "modulo": "10 A"
+   }
+  },
+  {
+   "id": "tomadas_tomada_tripla_10_a",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada tripla 10 A",
+   "tipo": "tomada",
+   "params": {
+    "postos": 3,
+    "modulo": "10 A"
+   }
+  },
+  {
+   "id": "tomadas_tomada_simples_20_a",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada simples 20 A",
+   "tipo": "tomada",
+   "params": {
+    "postos": 1,
+    "modulo": "20 A"
+   }
+  },
+  {
+   "id": "tomadas_tomada_dupla_20_a",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada dupla 20 A",
+   "tipo": "tomada",
+   "params": {
+    "postos": 2,
+    "modulo": "20 A"
+   }
+  },
+  {
+   "id": "tomadas_tomada_tripla_em_caixa_4x4",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada tripla em caixa 4x4",
+   "tipo": "tomada",
+   "params": {
+    "postos": 3,
+    "caixa": "4x4"
+   }
+  },
+  {
+   "id": "tomadas_tomada_media_simples",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada média simples",
+   "tipo": "tomada_media",
+   "params": {
+    "postos": 1
+   }
+  },
+  {
+   "id": "tomadas_tomada_media_dupla",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada média dupla",
+   "tipo": "tomada_media",
+   "params": {
+    "postos": 2
+   }
+  },
+  {
+   "id": "tomadas_tomada_alta",
+   "aba": "Tomadas",
+   "grupo": "Uso geral",
+   "nome": "Tomada alta",
+   "tipo": "tomada_alta",
+   "params": {}
+  },
+  {
+   "id": "tomadas_geladeira",
+   "aba": "Tomadas",
+   "grupo": "Aparelhos",
+   "nome": "Geladeira",
+   "tipo": "tomada_media",
+   "params": {
+    "postos": 1,
+    "potencia": 300.0,
+    "tensao": "127",
+    "tipo_circuito": "TUE",
+    "modulo": "10 A"
+   }
+  },
+  {
+   "id": "tomadas_lavadora",
+   "aba": "Tomadas",
+   "grupo": "Aparelhos",
+   "nome": "Lavadora",
+   "tipo": "tomada_media",
+   "params": {
+    "postos": 1,
+    "potencia": 1000.0,
+    "tensao": "127",
+    "tipo_circuito": "TUE",
+    "modulo": "10 A"
+   }
+  },
+  {
+   "id": "tomadas_lava_louca",
+   "aba": "Tomadas",
+   "grupo": "Aparelhos",
+   "nome": "Lava-louça",
+   "tipo": "tomada_media",
+   "params": {
+    "postos": 1,
+    "potencia": 1500.0,
+    "tensao": "127",
+    "tipo_circuito": "TUE",
+    "modulo": "20 A"
+   }
+  },
+  {
+   "id": "tomadas_micro_ondas",
+   "aba": "Tomadas",
+   "grupo": "Aparelhos",
+   "nome": "Micro-ondas",
+   "tipo": "tomada_media",
+   "params": {
+    "postos": 1,
+    "potencia": 1500.0,
+    "tensao": "127",
+    "tipo_circuito": "TUE",
+    "modulo": "20 A"
+   }
+  },
+  {
+   "id": "tomadas_forno_eletrico",
+   "aba": "Tomadas",
+   "grupo": "Aparelhos",
+   "nome": "Forno elétrico",
+   "tipo": "tomada_media",
+   "params": {
+    "postos": 1,
+    "potencia": 2000.0,
+    "tensao": "127",
+    "tipo_circuito": "TUE",
+    "modulo": "20 A"
+   }
+  },
+  {
+   "id": "tomadas_tomada_com_usb",
+   "aba": "Tomadas",
+   "grupo": "Especiais",
+   "nome": "Tomada com USB",
+   "tipo": "tomada",
+   "params": {
+    "acessorio": "USB"
+   }
+  },
+  {
+   "id": "tomadas_tomada_de_piso",
+   "aba": "Tomadas",
+   "grupo": "Especiais",
+   "nome": "Tomada de piso",
+   "tipo": "tomada",
+   "params": {
+    "local": "Piso",
+    "altura": 0.0
+   }
+  },
+  {
+   "id": "tomadas_tomada_externa_com_tampa",
+   "aba": "Tomadas",
+   "grupo": "Especiais",
+   "nome": "Tomada externa com tampa",
+   "tipo": "tomada",
+   "params": {
+    "local": "Externa com tampa",
+    "altura": 1.1
+   }
+  },
+  {
+   "id": "tomadas_chuveiro",
+   "aba": "Tomadas",
+   "grupo": "Pontos de força",
+   "nome": "Chuveiro",
+   "tipo": "ponto_forca",
+   "params": {
+    "aparelho": "Chuveiro",
+    "potencia": 5500.0,
+    "tensao": "220",
+    "altura": 2.2,
+    "caixa": "4x2",
+    "tipo_circuito": "TUE"
+   }
+  },
+  {
+   "id": "tomadas_torneira_eletrica",
+   "aba": "Tomadas",
+   "grupo": "Pontos de força",
+   "nome": "Torneira elétrica",
+   "tipo": "ponto_forca",
+   "params": {
+    "aparelho": "Torneira elétrica",
+    "potencia": 5500.0,
+    "tensao": "220",
+    "altura": 1.1,
+    "caixa": "4x2",
+    "tipo_circuito": "TUE"
+   }
+  },
+  {
+   "id": "tomadas_cooktop",
+   "aba": "Tomadas",
+   "grupo": "Pontos de força",
+   "nome": "Cooktop",
+   "tipo": "ponto_forca",
+   "params": {
+    "aparelho": "Cooktop",
+    "potencia": 6000.0,
+    "tensao": "220",
+    "altura": 1.0,
+    "caixa": "4x4",
+    "tipo_circuito": "TUE"
+   }
+  },
+  {
+   "id": "tomadas_aquecedor",
+   "aba": "Tomadas",
+   "grupo": "Pontos de força",
+   "nome": "Aquecedor",
+   "tipo": "ponto_forca",
+   "params": {
+    "aparelho": "Aquecedor",
+    "potencia": 3000.0,
+    "tensao": "220",
+    "altura": 1.8,
+    "caixa": "4x4",
+    "tipo_circuito": "TUE"
+   }
+  },
+  {
+   "id": "tomadas_ar_condicionado",
+   "aba": "Tomadas",
+   "grupo": "Pontos de força",
+   "nome": "Ar-condicionado",
+   "tipo": "ponto_forca",
+   "params": {
+    "aparelho": "Ar-condicionado",
+    "potencia": 1500.0,
+    "tensao": "220",
+    "altura": 2.2,
+    "caixa": "4x4",
+    "tipo_circuito": "TUE"
+   }
+  },
+  {
+   "id": "tomadas_bomba",
+   "aba": "Tomadas",
+   "grupo": "Pontos de força",
+   "nome": "Bomba",
+   "tipo": "ponto_forca",
+   "params": {
+    "aparelho": "Bomba",
+    "potencia": 750.0,
+    "tensao": "127",
+    "altura": 0.3,
+    "caixa": "4x2",
+    "tipo_circuito": "TUE"
+   }
+  },
+  {
+   "id": "tomadas_portao",
+   "aba": "Tomadas",
+   "grupo": "Pontos de força",
+   "nome": "Portão",
+   "tipo": "ponto_forca",
+   "params": {
+    "aparelho": "Portão",
+    "potencia": 500.0,
+    "tensao": "127",
+    "altura": 0.5,
+    "caixa": "4x2",
+    "tipo_circuito": "TUE"
+   }
+  },
+  {
+   "id": "comandos_interruptor_simples_1_tecla",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Interruptor simples 1 tecla",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 1,
+    "funcao": "Simples"
+   }
+  },
+  {
+   "id": "comandos_interruptor_simples_2_teclas",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Interruptor simples 2 teclas",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 2,
+    "funcao": "Simples"
+   }
+  },
+  {
+   "id": "comandos_interruptor_simples_3_teclas",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Interruptor simples 3 teclas",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 3,
+    "funcao": "Simples"
+   }
+  },
+  {
+   "id": "comandos_interruptor_paralelo_1_tecla",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Interruptor paralelo 1 tecla",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 1,
+    "funcao": "Paralelo"
+   }
+  },
+  {
+   "id": "comandos_interruptor_paralelo_2_teclas",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Interruptor paralelo 2 teclas",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 2,
+    "funcao": "Paralelo"
+   }
+  },
+  {
+   "id": "comandos_interruptor_paralelo_3_teclas",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Interruptor paralelo 3 teclas",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 3,
+    "funcao": "Paralelo"
+   }
+  },
+  {
+   "id": "comandos_interruptor_intermediario",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Interruptor intermediário",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 1,
+    "funcao": "Intermediário"
+   }
+  },
+  {
+   "id": "comandos_dimmer",
+   "aba": "Comandos",
+   "grupo": "Interruptores",
+   "nome": "Dimmer",
+   "tipo": "interruptor",
+   "params": {
+    "teclas": 1,
+    "funcao": "Dimmer"
+   }
+  },
+  {
+   "id": "comandos_interruptor_tomada",
+   "aba": "Comandos",
+   "grupo": "Conjuntos",
+   "nome": "Interruptor + tomada",
+   "tipo": "interruptor_tomada",
+   "params": {
+    "teclas": 1,
+    "postos": 1,
+    "funcao": "Simples"
+   }
+  },
+  {
+   "id": "comandos_2_teclas_tomada",
+   "aba": "Comandos",
+   "grupo": "Conjuntos",
+   "nome": "2 teclas + tomada",
+   "tipo": "interruptor_tomada",
+   "params": {
+    "teclas": 2,
+    "postos": 1,
+    "funcao": "Simples"
+   }
+  },
+  {
+   "id": "comandos_paralelo_tomada",
+   "aba": "Comandos",
+   "grupo": "Conjuntos",
+   "nome": "Paralelo + tomada",
+   "tipo": "interruptor_tomada",
+   "params": {
+    "teclas": 1,
+    "postos": 1,
+    "funcao": "Paralelo"
+   }
+  },
+  {
+   "id": "comandos_sensor_de_presenca_parede",
+   "aba": "Comandos",
+   "grupo": "Automáticos",
+   "nome": "Sensor de presença (parede)",
+   "tipo": "sensor_presenca",
+   "params": {}
+  },
+  {
+   "id": "comandos_sensor_de_presenca_teto",
+   "aba": "Comandos",
+   "grupo": "Automáticos",
+   "nome": "Sensor de presença (teto)",
+   "tipo": "sensor_presenca_teto",
+   "params": {}
+  },
+  {
+   "id": "comandos_fotocelula",
+   "aba": "Comandos",
+   "grupo": "Automáticos",
+   "nome": "Fotocélula",
+   "tipo": "fotocelula",
+   "params": {}
+  },
+  {
+   "id": "comandos_minuteria",
+   "aba": "Comandos",
+   "grupo": "Automáticos",
+   "nome": "Minuteria",
+   "tipo": "minuteria",
+   "params": {}
+  },
+  {
+   "id": "comandos_pulsador",
+   "aba": "Comandos",
+   "grupo": "Outros",
+   "nome": "Pulsador",
+   "tipo": "pulsador",
+   "params": {}
+  },
+  {
+   "id": "comandos_campainha",
+   "aba": "Comandos",
+   "grupo": "Outros",
+   "nome": "Campainha",
+   "tipo": "campainha",
+   "params": {}
+  },
+  {
+   "id": "comandos_interruptor_inteligente",
+   "aba": "Comandos",
+   "grupo": "Outros",
+   "nome": "Interruptor inteligente",
+   "tipo": "interruptor_inteligente",
+   "params": {}
+  },
+  {
+   "id": "comandos_controle_de_ventilador",
+   "aba": "Comandos",
+   "grupo": "Outros",
+   "nome": "Controle de ventilador",
+   "tipo": "controle_ventilador",
+   "params": {}
+  },
+  {
+   "id": "iluminacao_ponto_de_luz",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Ponto de luz",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Ponto de luz"
+   }
+  },
+  {
+   "id": "iluminacao_plafon",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Plafon",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Plafon"
+   }
+  },
+  {
+   "id": "iluminacao_lustre",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Lustre",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Lustre"
+   }
+  },
+  {
+   "id": "iluminacao_pendente",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Pendente",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Pendente"
+   }
+  },
+  {
+   "id": "iluminacao_spot_embutido",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Spot embutido",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Spot embutido"
+   }
+  },
+  {
+   "id": "iluminacao_tubular_led",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Tubular LED",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Tubular LED"
+   }
+  },
+  {
+   "id": "iluminacao_trilho",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Trilho",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Trilho"
+   }
+  },
+  {
+   "id": "iluminacao_fita_led_no_teto",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Fita LED no teto",
+   "tipo": "luz_teto",
+   "params": {
+    "modelo": "Fita LED"
+   }
+  },
+  {
+   "id": "iluminacao_painel_led_de_embutir",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Painel LED de embutir",
+   "tipo": "plafon_quadrado",
+   "params": {
+    "instalacao": "Embutir"
+   }
+  },
+  {
+   "id": "iluminacao_painel_led_de_sobrepor",
+   "aba": "Iluminação",
+   "grupo": "Teto",
+   "nome": "Painel LED de sobrepor",
+   "tipo": "plafon_quadrado",
+   "params": {
+    "instalacao": "Sobrepor"
+   }
+  },
+  {
+   "id": "iluminacao_arandela_interna",
+   "aba": "Iluminação",
+   "grupo": "Parede",
+   "nome": "Arandela interna",
+   "tipo": "arandela",
+   "params": {
+    "modelo": "Arandela interna"
+   }
+  },
+  {
+   "id": "iluminacao_arandela_externa",
+   "aba": "Iluminação",
+   "grupo": "Parede",
+   "nome": "Arandela externa",
+   "tipo": "arandela",
+   "params": {
+    "modelo": "Arandela externa"
+   }
+  },
+  {
+   "id": "iluminacao_balizador",
+   "aba": "Iluminação",
+   "grupo": "Parede",
+   "nome": "Balizador",
+   "tipo": "arandela",
+   "params": {
+    "modelo": "Balizador",
+    "altura": 0.4
+   }
+  },
+  {
+   "id": "iluminacao_fita_led_na_parede",
+   "aba": "Iluminação",
+   "grupo": "Parede",
+   "nome": "Fita LED na parede",
+   "tipo": "arandela",
+   "params": {
+    "modelo": "Fita LED"
+   }
+  },
+  {
+   "id": "iluminacao_refletor",
+   "aba": "Iluminação",
+   "grupo": "Externa e piso",
+   "nome": "Refletor",
+   "tipo": "arandela",
+   "params": {
+    "modelo": "Refletor",
+    "altura": 2.5
+   }
+  },
+  {
+   "id": "iluminacao_poste_de_jardim",
+   "aba": "Iluminação",
+   "grupo": "Externa e piso",
+   "nome": "Poste de jardim",
+   "tipo": "arandela",
+   "params": {
+    "modelo": "Poste de jardim",
+    "altura": 0.0
+   }
+  },
+  {
+   "id": "iluminacao_luminaria_de_piso",
+   "aba": "Iluminação",
+   "grupo": "Externa e piso",
+   "nome": "Luminária de piso",
+   "tipo": "arandela",
+   "params": {
+    "modelo": "Luminária de piso",
+    "altura": 0.0
+   }
+  },
+  {
+   "id": "iluminacao_ventilador_de_teto_com_luz",
+   "aba": "Iluminação",
+   "grupo": "Especiais",
+   "nome": "Ventilador de teto com luz",
+   "tipo": "ventilador_teto",
+   "params": {
+    "luz": "Com luz"
+   }
+  },
+  {
+   "id": "iluminacao_ventilador_de_teto_sem_luz",
+   "aba": "Iluminação",
+   "grupo": "Especiais",
+   "nome": "Ventilador de teto sem luz",
+   "tipo": "ventilador_teto",
+   "params": {
+    "luz": "Sem luz"
+   }
+  },
+  {
+   "id": "iluminacao_luminaria_de_emergencia",
+   "aba": "Iluminação",
+   "grupo": "Especiais",
+   "nome": "Luminária de emergência",
+   "tipo": "luz_emergencia",
+   "params": {}
+  },
+  {
+   "id": "distribuicao_quadro_de_distribuicao",
+   "aba": "Distribuição",
+   "grupo": "Itens",
+   "nome": "Quadro de distribuição",
+   "tipo": "quadro",
+   "params": {}
+  },
+  {
+   "id": "distribuicao_caixa_de_passagem",
+   "aba": "Distribuição",
+   "grupo": "Itens",
+   "nome": "Caixa de passagem",
+   "tipo": "caixa_passagem",
+   "params": {}
+  },
+  {
+   "id": "distribuicao_caixa_de_passagem_grande",
+   "aba": "Distribuição",
+   "grupo": "Itens",
+   "nome": "Caixa de passagem grande",
+   "tipo": "caixa_passagem_maior",
+   "params": {}
+  },
+  {
+   "id": "entrada_caixa_de_medicao",
+   "aba": "Entrada",
+   "grupo": "Itens",
+   "nome": "Caixa de medição",
+   "tipo": "medidor",
+   "params": {}
+  },
+  {
+   "id": "entrada_padrao_de_entrada",
+   "aba": "Entrada",
+   "grupo": "Itens",
+   "nome": "Padrão de entrada",
+   "tipo": "padrao_entrada",
+   "params": {}
+  },
+  {
+   "id": "dados_tomada_de_dados",
+   "aba": "Dados",
+   "grupo": "Itens",
+   "nome": "Tomada de dados",
+   "tipo": "tomada_rj45",
+   "params": {}
+  },
+  {
+   "id": "dados_patch_panel",
+   "aba": "Dados",
+   "grupo": "Itens",
+   "nome": "Patch panel",
+   "tipo": "patch_panel",
+   "params": {}
+  },
+  {
+   "id": "dados_rack",
+   "aba": "Dados",
+   "grupo": "Itens",
+   "nome": "Rack",
+   "tipo": "rack",
+   "params": {}
+  },
+  {
+   "id": "dados_access_point_wi_fi",
+   "aba": "Dados",
+   "grupo": "Itens",
+   "nome": "Access Point Wi-Fi",
+   "tipo": "ap_wifi",
+   "params": {}
+  },
+  {
+   "id": "dados_camera_cftv",
+   "aba": "Dados",
+   "grupo": "Itens",
+   "nome": "Câmera CFTV",
+   "tipo": "camera",
+   "params": {}
+  },
+  {
+   "id": "dados_caixa_telecom_dg",
+   "aba": "Dados",
+   "grupo": "Itens",
+   "nome": "Caixa telecom (DG)",
+   "tipo": "caixa_telecom",
+   "params": {}
+  },
+  {
+   "id": "solar_arranjo_fotovoltaico",
+   "aba": "Solar",
+   "grupo": "Itens",
+   "nome": "Arranjo fotovoltaico",
+   "tipo": "painel_fv",
+   "params": {}
+  },
+  {
+   "id": "solar_inversor_on_grid",
+   "aba": "Solar",
+   "grupo": "Itens",
+   "nome": "Inversor on-grid",
+   "tipo": "inversor_ongrid",
+   "params": {}
+  },
+  {
+   "id": "solar_inversor_off_grid",
+   "aba": "Solar",
+   "grupo": "Itens",
+   "nome": "Inversor off-grid",
+   "tipo": "inversor_offgrid",
+   "params": {}
+  },
+  {
+   "id": "solar_banco_de_baterias",
+   "aba": "Solar",
+   "grupo": "Itens",
+   "nome": "Banco de baterias",
+   "tipo": "banco_baterias",
+   "params": {}
+  },
+  {
+   "id": "solar_controlador_de_carga",
+   "aba": "Solar",
+   "grupo": "Itens",
+   "nome": "Controlador de carga",
+   "tipo": "controlador",
+   "params": {}
+  },
+  {
+   "id": "solar_string_box_cc",
+   "aba": "Solar",
+   "grupo": "Itens",
+   "nome": "String box CC",
+   "tipo": "string_box",
+   "params": {}
+  },
+  {
+   "id": "solar_medidor_bidirecional",
+   "aba": "Solar",
+   "grupo": "Itens",
+   "nome": "Medidor bidirecional",
+   "tipo": "medidor_bi",
+   "params": {}
+  },
+  {
+   "id": "aterramento_haste_de_aterramento",
+   "aba": "Aterramento",
+   "grupo": "Itens",
+   "nome": "Haste de aterramento",
+   "tipo": "haste_terra",
+   "params": {}
+  },
+  {
+   "id": "aterramento_bep_equipotencializacao",
+   "aba": "Aterramento",
+   "grupo": "Itens",
+   "nome": "BEP (equipotencialização)",
+   "tipo": "bep",
+   "params": {}
+  },
+  {
+   "id": "aterramento_captor_franklin",
+   "aba": "Aterramento",
+   "grupo": "Itens",
+   "nome": "Captor Franklin",
+   "tipo": "captor_franklin",
+   "params": {}
+  },
+  {
+   "id": "aterramento_dps",
+   "aba": "Aterramento",
+   "grupo": "Itens",
+   "nome": "DPS",
+   "tipo": "dps",
+   "params": {}
+  }
+ ]
+}

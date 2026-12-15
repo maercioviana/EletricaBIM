@@ -1,0 +1,83 @@
+﻿Grupo;Circuito;Quadro;Trecho;Eletroduto;Função;Fase;Seção (mm²);Tipo;Cor (sugestão);Comprimento (m);Origem do comprimento
+trecho;C1;QD-1;QD-1 e34 → luz_teto e17;d43;PE;;1,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;2,69;traçado
+trecho;C1;QD-1;QD-1 e34 → luz_teto e17;d43;neutro;;1,5;cobre, flexível, 450/750 V, PVC;azul-claro;2,69;traçado
+trecho;C1;QD-1;QD-1 e34 → luz_teto e17;d43;fase;A;1,5;cobre, flexível, 450/750 V, PVC;vermelho;2,69;traçado
+trecho;C1;QD-1;luz_teto e17 → luz_teto e18;d44;PE;;1,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,18;traçado
+trecho;C1;QD-1;luz_teto e17 → luz_teto e18;d44;neutro;;1,5;cobre, flexível, 450/750 V, PVC;azul-claro;3,18;traçado
+trecho;C1;QD-1;luz_teto e17 → luz_teto e18;d44;fase;A;1,5;cobre, flexível, 450/750 V, PVC;vermelho;3,18;traçado
+trecho;C1;QD-1;luz_teto e18 → luz_teto e19;d45;PE;;1,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,18;traçado
+trecho;C1;QD-1;luz_teto e18 → luz_teto e19;d45;neutro;;1,5;cobre, flexível, 450/750 V, PVC;azul-claro;3,18;traçado
+trecho;C1;QD-1;luz_teto e18 → luz_teto e19;d45;fase;A;1,5;cobre, flexível, 450/750 V, PVC;vermelho;3,18;traçado
+trecho;C1;QD-1;luz_teto e18 → interruptor e21;d46;PE;;1,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,22;traçado
+trecho;C1;QD-1;luz_teto e18 → interruptor e21;d46;fase;A;1,5;cobre, flexível, 450/750 V, PVC;vermelho;3,22;traçado
+trecho;C1;QD-1;luz_teto e18 → interruptor e21;d46;retorno;;1,5;cobre, flexível, 450/750 V, PVC;amarelo;3,22;traçado
+trecho;C1;QD-1;luz_teto e19 → interruptor e22;d47;PE;;1,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,22;traçado
+trecho;C1;QD-1;luz_teto e19 → interruptor e22;d47;fase;A;1,5;cobre, flexível, 450/750 V, PVC;vermelho;3,22;traçado
+trecho;C1;QD-1;luz_teto e19 → interruptor e22;d47;retorno;;1,5;cobre, flexível, 450/750 V, PVC;amarelo;3,22;traçado
+trecho;C1;QD-1;luz_teto e17 → interruptor e20;d48;PE;;1,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,26;traçado
+trecho;C1;QD-1;luz_teto e17 → interruptor e20;d48;fase;A;1,5;cobre, flexível, 450/750 V, PVC;vermelho;3,26;traçado
+trecho;C1;QD-1;luz_teto e17 → interruptor e20;d48;retorno;;1,5;cobre, flexível, 450/750 V, PVC;amarelo;3,26;traçado
+trecho;C2;QD-1;QD-1 e34 → luz_teto e17;d49;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;2,69;traçado
+trecho;C2;QD-1;QD-1 e34 → luz_teto e17;d49;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;2,69;traçado
+trecho;C2;QD-1;QD-1 e34 → luz_teto e17;d49;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;2,69;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e24;d50;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;4,14;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e24;d50;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;4,14;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e24;d50;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;4,14;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e23;d51;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;4,33;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e23;d51;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;4,33;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e23;d51;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;4,33;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e25;d52;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;4,33;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e25;d52;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;4,33;traçado
+trecho;C2;QD-1;luz_teto e17 → tomada e25;d52;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;4,33;traçado
+trecho;C2;QD-1;luz_teto e17 → luz_teto e18;d53;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,22;traçado
+trecho;C2;QD-1;luz_teto e17 → luz_teto e18;d53;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;3,22;traçado
+trecho;C2;QD-1;luz_teto e17 → luz_teto e18;d53;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;3,22;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e28;d54;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;4,02;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e28;d54;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;4,02;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e28;d54;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;4,02;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e27;d55;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;4,14;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e27;d55;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;4,14;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e27;d55;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;4,14;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e26;d56;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;4,36;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e26;d56;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;4,36;traçado
+trecho;C2;QD-1;luz_teto e18 → tomada e26;d56;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;4,36;traçado
+trecho;C3;QD-1;QD-1 e34 → luz_teto e17;d57;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;2,80;traçado
+trecho;C3;QD-1;QD-1 e34 → luz_teto e17;d57;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;2,80;traçado
+trecho;C3;QD-1;QD-1 e34 → luz_teto e17;d57;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;2,80;traçado
+trecho;C3;QD-1;luz_teto e17 → luz_teto e18;d58;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,25;traçado
+trecho;C3;QD-1;luz_teto e17 → luz_teto e18;d58;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;3,25;traçado
+trecho;C3;QD-1;luz_teto e17 → luz_teto e18;d58;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;3,25;traçado
+trecho;C3;QD-1;luz_teto e18 → luz_teto e19;d59;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,22;traçado
+trecho;C3;QD-1;luz_teto e18 → luz_teto e19;d59;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;3,22;traçado
+trecho;C3;QD-1;luz_teto e18 → luz_teto e19;d59;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;3,22;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada_media e32;d60;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,21;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada_media e32;d60;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;3,21;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada_media e32;d60;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;3,21;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada_media e31;d61;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,53;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada_media e31;d61;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;3,53;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada_media e31;d61;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;3,53;traçado
+trecho;C3;QD-1;tomada_media e31 → tomada_media e30;d62;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;2,18;traçado
+trecho;C3;QD-1;tomada_media e31 → tomada_media e30;d62;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;2,18;traçado
+trecho;C3;QD-1;tomada_media e31 → tomada_media e30;d62;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;2,18;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada e29;d63;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;4,02;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada e29;d63;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;4,02;traçado
+trecho;C3;QD-1;luz_teto e19 → tomada e29;d63;neutro;;2,5;cobre, flexível, 450/750 V, PVC;azul-claro;4,02;traçado
+trecho;C4;QD-1;QD-1 e34 → luz_teto e17;d64;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;2,94;traçado
+trecho;C4;QD-1;QD-1 e34 → luz_teto e17;d64;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;2,94;traçado
+trecho;C4;QD-1;QD-1 e34 → luz_teto e17;d64;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;2,94;traçado
+trecho;C4;QD-1;luz_teto e17 → luz_teto e18;d65;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;3,39;traçado
+trecho;C4;QD-1;luz_teto e17 → luz_teto e18;d65;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;3,39;traçado
+trecho;C4;QD-1;luz_teto e17 → luz_teto e18;d65;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;3,39;traçado
+trecho;C4;QD-1;luz_teto e18 → tomada_alta e33;d66;PE;;2,5;cobre, flexível, 450/750 V, PVC;verde-amarelo;2,63;traçado
+trecho;C4;QD-1;luz_teto e18 → tomada_alta e33;d66;fase;A;2,5;cobre, flexível, 450/750 V, PVC;vermelho;2,63;traçado
+trecho;C4;QD-1;luz_teto e18 → tomada_alta e33;d66;fase;B;2,5;cobre, flexível, 450/750 V, PVC;preto;2,63;traçado
+
+TOTAIS (traçado + alimentadores informados)
+Função;Seção (mm²);Tipo;Líquido (m);Compra com 15% de sobra (m)
+PE;1,5;cobre, flexível, 450/750 V, PVC;18,75;21,56
+PE;2,5;cobre, flexível, 450/750 V, PVC;62,43;71,79
+fase;1,5;cobre, flexível, 450/750 V, PVC;18,75;21,56
+fase;2,5;cobre, flexível, 450/750 V, PVC;71,39;82,09
+neutro;1,5;cobre, flexível, 450/750 V, PVC;9,05;10,41
+neutro;2,5;cobre, flexível, 450/750 V, PVC;53,47;61,49
+retorno;1,5;cobre, flexível, 450/750 V, PVC;9,70;11,15

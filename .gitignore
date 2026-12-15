@@ -1,0 +1,17 @@
+# Fora do repositório a pedido do usuário
+divulgacao/
+# Sincronização do Google Drive
+.tmp.drivedownload/
+.tmp.driveupload/
+desktop.ini
+# Normas e manuais de concessionárias: direito de redistribuição não conferido
+codigo-fonte/normas/
+# Gerados de novo
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+codigo-fonte/instalador/saida/
+.pytest_cache/
+*.bak

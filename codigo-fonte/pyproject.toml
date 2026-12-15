@@ -1,0 +1,10 @@
+[project]
+name = "eletricabim"
+version = "0.2.0a21"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.13"
+dependencies = ["PySide6", "ezdxf", "shapely", "numpy", "pillow", "openpyxl", "ifcopenshell"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
